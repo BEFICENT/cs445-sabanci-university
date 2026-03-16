@@ -1,0 +1,1202 @@
+[
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_base_t00_p10_m100",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 152,
+    "accuracy": 0.4935064935064935,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_base_t00_p10_m100.task1.jsonl",
+    "runtime_sec": 211.23424172401428,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_base_t00_p09_m100",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 154,
+    "accuracy": 0.5,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_base_t00_p09_m100.task1.jsonl",
+    "runtime_sec": 218.09425377845764,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_base_t00_p07_m100",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 169,
+    "accuracy": 0.5487012987012987,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_base_t00_p07_m100.task1.jsonl",
+    "runtime_sec": 210.6228518486023,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_base_t05_p10_m100",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 178,
+    "accuracy": 0.577922077922078,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_base_t05_p10_m100.task1.jsonl",
+    "runtime_sec": 202.05717182159424,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_base_t05_p09_m100",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 178,
+    "accuracy": 0.577922077922078,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_base_t05_p09_m100.task1.jsonl",
+    "runtime_sec": 216.78785634040833,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_base_t05_p07_m100",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 187,
+    "accuracy": 0.6071428571428571,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_base_t05_p07_m100.task1.jsonl",
+    "runtime_sec": 226.3001265525818,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_base_t08_p10_m100",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 166,
+    "accuracy": 0.538961038961039,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_base_t08_p10_m100.task1.jsonl",
+    "runtime_sec": 217.811514377594,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_base_t08_p09_m100",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 169,
+    "accuracy": 0.5487012987012987,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_base_t08_p09_m100.task1.jsonl",
+    "runtime_sec": 221.75514578819275,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_base_t08_p07_m100",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 175,
+    "accuracy": 0.5681818181818182,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_base_t08_p07_m100.task1.jsonl",
+    "runtime_sec": 207.10110569000244,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_base_t12_p10_m100",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 122,
+    "accuracy": 0.3961038961038961,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_base_t12_p10_m100.task1.jsonl",
+    "runtime_sec": 226.9935257434845,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_base_t12_p09_m100",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 132,
+    "accuracy": 0.42857142857142855,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_base_t12_p09_m100.task1.jsonl",
+    "runtime_sec": 221.84595155715942,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_base_t12_p07_m100",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 145,
+    "accuracy": 0.4707792207792208,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_base_t12_p07_m100.task1.jsonl",
+    "runtime_sec": 229.65664625167847,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_reasoned_t00_p10_m1000",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 146,
+    "accuracy": 0.474025974025974,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_reasoned_t00_p10_m1000.task1.jsonl",
+    "runtime_sec": 952.4060604572296,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_reasoned_t00_p09_m1000",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 137,
+    "accuracy": 0.4448051948051948,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_reasoned_t00_p09_m1000.task1.jsonl",
+    "runtime_sec": 1091.1490654945374,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_reasoned_t00_p07_m1000",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 144,
+    "accuracy": 0.4675324675324675,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_reasoned_t00_p07_m1000.task1.jsonl",
+    "runtime_sec": 1101.2959682941437,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_reasoned_t03_p10_m1000",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 140,
+    "accuracy": 0.45454545454545453,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_reasoned_t03_p10_m1000.task1.jsonl",
+    "runtime_sec": 1251.1885721683502,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_reasoned_t03_p09_m1000",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 157,
+    "accuracy": 0.5097402597402597,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_reasoned_t03_p09_m1000.task1.jsonl",
+    "runtime_sec": 1189.4010231494904,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_reasoned_t03_p07_m1000",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 139,
+    "accuracy": 0.4512987012987013,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_reasoned_t03_p07_m1000.task1.jsonl",
+    "runtime_sec": 1255.3533763885498,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_reasoned_t06_p10_m1000",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 144,
+    "accuracy": 0.4675324675324675,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_reasoned_t06_p10_m1000.task1.jsonl",
+    "runtime_sec": 1058.7797639369965,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_reasoned_t06_p09_m1000",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 158,
+    "accuracy": 0.512987012987013,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_reasoned_t06_p09_m1000.task1.jsonl",
+    "runtime_sec": 1121.5177948474884,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_reasoned_t06_p07_m1000",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 141,
+    "accuracy": 0.4577922077922078,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_reasoned_t06_p07_m1000.task1.jsonl",
+    "runtime_sec": 1195.461050748825,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_reasoned_t10_p10_m1000",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 141,
+    "accuracy": 0.4577922077922078,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_reasoned_t10_p10_m1000.task1.jsonl",
+    "runtime_sec": 994.7214951515198,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_reasoned_t10_p09_m1000",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 121,
+    "accuracy": 0.39285714285714285,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_reasoned_t10_p09_m1000.task1.jsonl",
+    "runtime_sec": 1028.926592350006,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_reasoned_t10_p07_m1000",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 134,
+    "accuracy": 0.43506493506493504,
+    "records_path": "tinker_runs\\nihat_gptoss_20b_reasoned_t10_p07_m1000.task1.jsonl",
+    "runtime_sec": 1001.8270103931427,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_base_t00_p10_m100",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 43,
+    "accuracy": 0.1396103896103896,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_base_t00_p10_m100.task1.jsonl",
+    "runtime_sec": 371.53707480430603,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_base_t00_p09_m100",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 45,
+    "accuracy": 0.1461038961038961,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_base_t00_p09_m100.task1.jsonl",
+    "runtime_sec": 410.6746611595154,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_base_t00_p07_m100",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 41,
+    "accuracy": 0.1331168831168831,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_base_t00_p07_m100.task1.jsonl",
+    "runtime_sec": 346.77706265449524,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_base_t05_p10_m100",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 38,
+    "accuracy": 0.12337662337662338,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_base_t05_p10_m100.task1.jsonl",
+    "runtime_sec": 375.80764269828796,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_base_t05_p09_m100",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 32,
+    "accuracy": 0.1038961038961039,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_base_t05_p09_m100.task1.jsonl",
+    "runtime_sec": 354.64508605003357,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_base_t05_p07_m100",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 26,
+    "accuracy": 0.08441558441558442,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_base_t05_p07_m100.task1.jsonl",
+    "runtime_sec": 349.61663579940796,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_base_t08_p10_m100",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 43,
+    "accuracy": 0.1396103896103896,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_base_t08_p10_m100.task1.jsonl",
+    "runtime_sec": 417.30595779418945,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_base_t08_p09_m100",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 38,
+    "accuracy": 0.12337662337662338,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_base_t08_p09_m100.task1.jsonl",
+    "runtime_sec": 346.2799320220947,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_base_t08_p07_m100",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 37,
+    "accuracy": 0.12012987012987013,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_base_t08_p07_m100.task1.jsonl",
+    "runtime_sec": 382.0493607521057,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_base_t12_p10_m100",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 38,
+    "accuracy": 0.12337662337662338,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_base_t12_p10_m100.task1.jsonl",
+    "runtime_sec": 395.3509211540222,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_base_t12_p09_m100",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 50,
+    "accuracy": 0.16233766233766234,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_base_t12_p09_m100.task1.jsonl",
+    "runtime_sec": 400.0274467468262,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_base_t12_p07_m100",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 42,
+    "accuracy": 0.13636363636363635,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_base_t12_p07_m100.task1.jsonl",
+    "runtime_sec": 353.42904019355774,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_reasoned_t00_p10_m1000",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 91,
+    "accuracy": 0.29545454545454547,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_reasoned_t00_p10_m1000.task1.jsonl",
+    "runtime_sec": 1603.062054157257,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_reasoned_t00_p09_m1000",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 83,
+    "accuracy": 0.2694805194805195,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_reasoned_t00_p09_m1000.task1.jsonl",
+    "runtime_sec": 1656.1315484046936,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_reasoned_t00_p07_m1000",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 79,
+    "accuracy": 0.2564935064935065,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_reasoned_t00_p07_m1000.task1.jsonl",
+    "runtime_sec": 1382.1189472675323,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_reasoned_t03_p10_m1000",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 66,
+    "accuracy": 0.21428571428571427,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_reasoned_t03_p10_m1000.task1.jsonl",
+    "runtime_sec": 1016.2757384777069,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_reasoned_t03_p09_m1000",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 85,
+    "accuracy": 0.275974025974026,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_reasoned_t03_p09_m1000.task1.jsonl",
+    "runtime_sec": 1195.472620010376,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_reasoned_t03_p07_m1000",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 77,
+    "accuracy": 0.25,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_reasoned_t03_p07_m1000.task1.jsonl",
+    "runtime_sec": 1073.506483078003,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_reasoned_t06_p10_m1000",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 78,
+    "accuracy": 0.2532467532467532,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_reasoned_t06_p10_m1000.task1.jsonl",
+    "runtime_sec": 1354.3307094573975,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_reasoned_t06_p09_m1000",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 78,
+    "accuracy": 0.2532467532467532,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_reasoned_t06_p09_m1000.task1.jsonl",
+    "runtime_sec": 1137.9492614269257,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_reasoned_t06_p07_m1000",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 67,
+    "accuracy": 0.21753246753246752,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_reasoned_t06_p07_m1000.task1.jsonl",
+    "runtime_sec": 1182.1393971443176,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_reasoned_t10_p10_m1000",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 77,
+    "accuracy": 0.25,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_reasoned_t10_p10_m1000.task1.jsonl",
+    "runtime_sec": 1633.4804077148438,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_reasoned_t10_p09_m1000",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 89,
+    "accuracy": 0.288961038961039,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_reasoned_t10_p09_m1000.task1.jsonl",
+    "runtime_sec": 1707.519434928894,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_120b_reasoned_t10_p07_m1000",
+    "model": "openai/gpt-oss-120b",
+    "notes": "Larger GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 76,
+    "accuracy": 0.24675324675324675,
+    "records_path": "tinker_runs\\nihat_gptoss_120b_reasoned_t10_p07_m1000.task1.jsonl",
+    "runtime_sec": 1490.0022246837616,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  }
+]

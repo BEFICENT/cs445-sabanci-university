@@ -1,0 +1,5 @@
+peft>=0.12.0
+trl>=0.10.0
+accelerate>=0.33.0
+sentencepiece
+

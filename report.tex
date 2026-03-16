@@ -1,0 +1,593 @@
+\documentclass[conference]{IEEEtran}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype}
+
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{float}
+\usepackage{fvextra}
+\usepackage{graphicx}
+\usepackage[section]{placeins}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{analysis_artifacts/latest/all/plots/}}
+
+\title{Response Clarity Classification with Inference Sweeps and LoRA Fine-Tuning}
+
+\author{
+\IEEEauthorblockN{
+Bilal Mehmet Gebenoglu, Nihat Omer Karaca, Kemal Erbakirci, Tuna Solakoglu, Efe Sozer
+}
+\IEEEauthorblockA{Sabanci University \\ CS445 --- Group 31}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We investigated the response clarity classification problem for political question--answer pairs (Task 1), corresponding to Task 6 of the SemEval-2025 shared tasks. Given a question posed to a U.S.\ president, the goal is to classify the answer as \emph{Clear Reply}, \emph{Clear Non-Reply}, or \emph{Ambivalent}. Using the QEvasion dataset \cite{thomas2024ineversaidthat} (3,448 train / 308 test), we evaluated 257 hosted inference configurations across multiple LLM families, prompt styles, and decoding settings to build a portfolio of candidates for fine-tuning. We then applied parameter-efficient adaptation with LoRA to a small subset of promising models. Our best system (LoRA on GPT-OSS-20B) achieves 67.51\% macro-F1 with 0\% \texttt{Unknown}.
+\end{abstract}
+\vspace{0.5cm}
+\begin{IEEEkeywords}
+response clarity, political interviews, LLM evaluation, LoRA, decoding, QEvasion
+\end{IEEEkeywords}
+
+\section{Introduction}
+Politicians frequently respond to questions about political issues with varying degrees of directness. Some answers may explicitly address the question, while others may intentionally evade it, or even refuse to answer. The QEvasion benchmark frames this as response clarity classification \cite{thomas2024ineversaidthat}, a 3-way label prediction task over question–answer pairs from U.S. presidential interviews. To solve this problem, we focused on leveraging various Large Language Models available in the Thinking Machines framework \cite{thinkingmachines_tinker} to create a portfolio of options for potential finetuning and see how the models performed with default settings and config changes. Lastly, our approach is shaped by two practical challenges: first, the dataset contains many ambivalent question and answer pairs, which could lead to overfitting the finetuning results toward the ambivalent label. Second, LLM outputs are not guaranteed to adhere to a strict label format across different models and decoding settings. Therefore, we (i) evaluate using imbalance-aware metrics (macro-F1 and macro recall / balanced accuracy), and (ii) explicitly treat format failures as \texttt{Unknown} rather than forcing a label.
+
+\section{Related Work}
+Thomas et al.~\cite{thomas2024ineversaidthat} introduce the QEvasion dataset, a response-clarity taxonomy, and baseline systems including encoder-based models, prompted large language models, and LoRA-based instruction tuning. Their work primarily focuses on dataset construction and baseline modeling.
+\vspace{0.5cm}
+
+In contrast, our work focuses on the evaluation behavior of modern hosted large language models at inference time. Prior studies show that inference-time decoding choices, such as temperature and sampling strategies, can significantly affect output stability, correctness, and calibration. Lee et al.~\cite{lee2023localtemperature} propose decoding modifications to reduce generation pathologies, while Xie et al.~\cite{xie2024adaptivetemperature} study adaptive temperature scaling for improved calibration.
+\vspace{0.5cm}
+
+Practical deployment constraints further motivate efficient inference techniques. Dettmers et al.~\cite{dettmers2022llmint8} and Liu et al.~\cite{liu2023llmfp4} show that quantization enables scalable inference but can also affect model behavior and reasoning quality, especially under low-precision settings. Finally, LoRA~\cite{hu2021lora} provides a parameter-efficient fine-tuning method that adapts large models using low-rank updates while keeping the base weights frozen.
+\vspace{0.5cm}
+
+Building on these works, we treat decoding parameters and prompt style as explicit experimental variables and evaluate a large set of inference configurations across multiple model families. Unlike prior approaches that assume valid outputs, we explicitly track invalid generations as an \texttt{Unknown} outcome. This allows us to analyze the trade-off between prediction quality, output reliability, and computational cost, and to guide selective LoRA fine-tuning through a portfolio-based model selection strategy.
+
+\section{Methodology}
+\subsection{Dataset}
+We use the HuggingFace dataset \texttt{ailsntua/QEvasion} \cite{thomas2024ineversaidthat} with the official splits: 3,448 training examples and 308 test examples. Labels are \{\emph{Clear Reply}, \emph{Clear Non-Reply}, \emph{Ambivalent}\}. The test set is imbalanced (66.88\% Ambivalent), so we report macro-F1 and macro recall in addition to accuracy.
+
+\subsection{Models and inference configurations}
+We evaluate several modern large language model families; for example, Llama, Qwen, DeepSeek, GPT-OSS, etc. using a hosted inference service provided by Thinking Machines \cite{thinkingmachines_tinker}. Each experimental run is defined by a specific combination of model choice, prompt style, and decoding parameters, including temperature, top-p, and maximum token length.
+\vspace{0.5cm}
+
+To study how prompting strategy affects both predictive quality and output reliability, we adopt two distinct prompt styles. The \textit{Base} prompt is intentionally minimal and is designed to elicit only the final classification label, with a strict token budget of 100 tokens. In contrast, the \textit{Reasoned} prompt allows models to generate intermediate reasoning steps while still requiring a final label marker, with a higher token limit of 1000 tokens.
+\vspace{0.5cm}
+
+For each model--prompt pair, we sweep a small but targeted grid of temperature and top-p values, resulting in a total of 257 unique inference configurations. All configurations are evaluated on the full 308-example test split to ensure consistency and comparability across runs.
+\vspace{0.5cm}
+
+Rather than treating this sweep as an exhaustive search, we view it as a structured way to construct a portfolio of candidate LLM configurations. This portfolio allows us to systematically analyze performance, robustness, and cost trade-offs under practical constraints, and to identify a small subset of models that are both effective and feasible for subsequent fine-tuning.
+
+\subsection{Prompting: base vs.\ reasoned vs.\ few-shot}
+Prompt design matters for two distinct reasons in our setting: (i) the model must understand the task and label taxonomy, and (ii) outputs must be parseable under a strict label-extraction rule. We therefore use prompt templates that standardize the decision interface across models and minimize ambiguity about the required output.
+
+\textbf{Base (zero-shot).} The base prompt is intentionally short and instruction-like. It presents the task definition, enumerates the three allowed labels, and shows an explicit output contract: the model must return exactly one label in the form \texttt{[[FINAL: <label>]]}. We discourage additional commentary to reduce truncation and format drift under the 100-token budget.
+
+\textbf{Reasoned (zero-shot).} The reasoned prompt uses the same label taxonomy and output contract, but explicitly allows intermediate reasoning and longer completions (up to 1000 tokens). This can help some models calibrate Ambivalent boundaries, but it also increases exposure to formatting failures if the final tag is omitted or the generation drifts off-task.
+
+\textbf{Few-shot.} For a small subset of runs, we prepend three exemplars (one per class) sampled from the training split before the test query. Each exemplar includes the question, the answer, and the gold label in the same \texttt{[[FINAL: ...]]} format. We explicitly ensure that none of the 308 test examples appear among these exemplars to avoid leakage. This version keeps the same output contract, so the only change is providing concrete decision examples.
+
+\subsection{Prompting and label extraction}
+To make the evaluation robust across different model families and to reduce output format drift, we follow a structured prompting strategy. Models are instructed to output their prediction using the strict format: \texttt{[[FINAL: <label>]]}. If parsing fails (malformed output, truncation, incoherent text), we assign \texttt{Unknown}. This explicitly separates unusable outputs from incorrect label predictions.
+
+\subsection{LoRA fine-tuning}
+Based on our methodology, we select models that perform well on an initial evaluation using a held-out subset corresponding to 10\% of the dataset. We then fine-tune chosen base models using LoRA \cite{hu2021lora}, following the parameter-efficient adaptation strategy used in prior QEvasion baselines \cite{thomas2024ineversaidthat} but implemented through the hosted training interface. The fine-tuned models are re-evaluated on the same held-out test split. To prevent data leakage, we verify that training examples do not overlap with the test set by matching normalized \texttt{(question, answer)} text keys across splits.
+
+\subsection{Evaluation metrics}
+We compute metrics that are both imbalance-aware and robust to invalid generations:
+\begin{itemize}
+  \item \textbf{Accuracy (blunt):} standard accuracy treating \texttt{Unknown} as incorrect.
+  \item \textbf{Macro precision/recall/F1:} unskewed averages over the three labels. In our implementation, balanced accuracy is the mean per-class recall, i.e., macro recall.
+  \item \textbf{Unknown rate:} percentage of samples with invalid/unparseable labels.
+  \item \textbf{Error types:} ``polar'' mistakes (Clear Reply $\leftrightarrow$ Clear Non-Reply) vs.\ ``slight'' mistakes (errors involving Ambivalent).
+\end{itemize}
+We also estimate token cost per run using a uniform tokenizer as an approximate, model-agnostic proxy to study cost--quality trade-offs.
+
+\section{Results}
+\subsection{Baselines and overall trends}
+Because the test split is Ambivalent-heavy, a naive majority baseline (always predict Ambivalent) achieves 66.88\% accuracy but only 26.70\% macro-F1 (Table~\ref{tab:top_configs}). This illustrates how accuracy can be inflated under imbalance; we therefore center macro-F1 and balanced accuracy (macro recall) in our analysis.
+
+\subsection{Top configurations and macro-F1 ranking}
+Fig.~\ref{fig:top_runs_macro_f1_main} provides a compact view of the strongest configurations under macro-F1, highlighting that LoRA-tuned runs dominate the top ranks under an imbalance-aware metric.
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{top_runs_macro_f1.png}
+  \caption{Top configurations ranked by macro-F1 (higher is better).}
+  \label{fig:top_runs_macro_f1_main}
+\end{figure}
+
+\subsection{Cost--quality trade-off}
+While raw performance is important, practical deployment also depends on inference cost. Fig.~\ref{fig:pareto_cost_main} shows the Pareto frontier for macro-F1 versus estimated cost per 1k examples, which helps identify models that are both accurate and efficient.
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{pareto_macro_f1_vs_cost.png}
+  \caption{Pareto frontier: macro-F1 vs.\ estimated cost per 1k examples.}
+  \label{fig:pareto_cost_main}
+\end{figure}
+
+\subsection{Top configurations (accuracy vs macro metrics)}
+Table~\ref{tab:top_configs} summarizes representative systems from our run bank. The best system overall is a LoRA-tuned GPT-OSS-20B configuration that achieves 76.95\% accuracy and 67.51\% macro-F1 (temperature=0.5, top-p=0.7, max tokens 100) while producing valid labels for all test examples. We also report macro precision and macro recall (balanced accuracy): this separation is useful because precision and recall behave differently under (i) strong class imbalance and (ii) the presence of an explicit \texttt{Unknown} outcome.
+
+\begin{table}[t]
+\caption{Representative configurations on the QEvasion test split (all metrics in \%). Macro recall is reported as balanced accuracy.}
+\label{tab:top_configs}
+\centering
+{\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{System} & \textbf{Acc} & \textbf{Prec} & \textbf{Rec} & \textbf{F1} & \textbf{Unk} & \textbf{\$/1k} \\
+\midrule
+Majority (Ambivalent) & 66.88 & 22.29 & 33.33 & 26.70 & 0.0 & -- \\
+Qwen3-VL-235B (base) & 62.01 & 50.75 & 56.23 & 51.78 & 0.0 & 0.486 \\
+Qwen3-8B LoRA (base) & 70.13 & 61.23 & 72.42 & 64.57 & 0.0 & 0.062 \\
+GPT-OSS-20B LoRA (base) & 76.95 & 71.88 & 65.23 & 67.51 & 0.0 & 0.057 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\subsection{Metric interactions (why accuracy is not enough)}
+We observe that accuracy and imbalance-aware metrics can disagree substantially. Because Ambivalent dominates the test split, many configurations achieve competitive accuracy by over-predicting Ambivalent, yet they fail to recover the minority classes. Appendix Fig.~\ref{fig:app_balanced_vs_blunt} visualizes this effect: points with similar accuracy can have very different balanced accuracy (macro recall), and the relationship is not tight. Appendix Fig.~\ref{fig:app_f1_blunt} further shows that macro-F1 grows with accuracy only up to a point; beyond that, differences reflect minority-class behavior rather than majority-class matching.
+
+Macro precision adds another complementary view. Because \texttt{Unknown} is treated as unusable output (and not forced into a label), a configuration can appear to have reasonable macro precision while still failing to answer consistently; this is why we always interpret macro precision jointly with macro recall and the \texttt{Unknown} rate (Appendix Fig.~\ref{fig:app_macro_prec_unknown}). In practice, macro-F1 summarizes the trade-off between precision and recall per class, and is therefore our primary selection metric.
+
+\subsection{Effect of LoRA fine-tuning}
+LoRA provides the largest performance gains in our experiments. For GPT-OSS-20B, LoRA increases macro-F1 from 31.19\% to 67.51\% and eliminates \texttt{Unknown} outputs (Table~\ref{tab:lora_gain}). For Qwen3-8B, LoRA improves both macro-F1 and balanced accuracy, indicating better minority-class behavior under the skewed test distribution.
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{paired_nonlora_vs_lora.png}
+  \caption{Paired comparison of Non-LoRA vs.\ LoRA (best run per bucket, zero-shot) across metrics.}
+  \label{fig:lora_paired}
+\end{figure}
+
+\begin{table}[H]
+\caption{Effect of LoRA fine-tuning on representative base models (all metrics in \%).}
+\label{tab:lora_gain}
+\centering
+{\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Model} & \textbf{Setting} & \textbf{Acc} & \textbf{Prec} & \textbf{Rec} & \textbf{F1} \\
+\midrule
+GPT-OSS-20B & Base & 60.71 & 48.40 & 32.85 & 31.19 \\
+GPT-OSS-20B & LoRA & 76.95 & 71.88 & 65.23 & 67.51 \\
+Qwen3-8B & Base & 59.74 & 47.74 & 49.16 & 48.37 \\
+Qwen3-8B & LoRA & 70.13 & 61.23 & 72.42 & 64.57 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\subsection{Prompt style and model ``kind''}
+Beyond model choice, our sweep varies prompt styles (base vs.\ reasoned) and model ``kinds'' (e.g., Base, Instruction, Reasoning, Vision, LoRA). Across the full run bank, the distributions suggest that prompt style alone does not guarantee better performance; instead, performance is primarily driven by the interaction between model family and the prompting constraints (Appendix Fig.~\ref{fig:app_metrics_prompt_style}). Within LoRA runs specifically, we observe that base prompting tends to be more reliable for strict label extraction (lower \texttt{Unknown}) while retaining strong macro-F1, whereas reasoned prompting can be competitive but is more sensitive to decoding and token budget (Appendix Fig.~\ref{fig:app_lora_prompt_style}).
+
+\subsection{Effect of prompting (zero-shot vs few-shot)}
+Few-shot prompting is often expected to reduce format drift and improve boundary calibration by showing label examples. We implemented a small, controlled few-shot prompt that injects one example per class drawn from the training set (and explicitly excluded the 308 test examples to avoid leakage). We then re-ran evaluation on the same test set.
+
+Contrary to our initial expectation, the matched comparisons indicate that few-shot does not consistently improve performance in our setting. In Fig.~\ref{fig:zs_fs_paired}, the best available few-shot variants underperform the corresponding zero-shot variants on macro-F1, balanced accuracy, and blunt accuracy. The most plausible explanation is that the additional examples introduce style and topic biases that do not align with the test distribution, or they shift the model toward over-fitting the specific exemplars. This result motivates treating few-shot prompting as another tunable component rather than a guaranteed improvement, and reinforces the value of portfolio-based screening.
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{paired_zeroshot_vs_fewshot.png}
+  \caption{Paired comparison of matched zero-shot vs.\ few-shot prompting (Non-LoRA only) across metrics.}
+  \label{fig:zs_fs_paired}
+\end{figure}
+
+\subsection{Error analysis}
+Fig.~\ref{fig:confusion_best} shows the confusion matrix for the best run. Errors are dominated by Ambivalent boundary confusions (Clear Reply $\leftrightarrow$ Ambivalent and Clear Non-Reply $\leftrightarrow$ Ambivalent). Importantly, ``polar'' errors (Clear Reply $\leftrightarrow$ Clear Non-Reply) are absent in this best configuration, which is desirable when the two clear classes have opposite semantic meaning.
+
+Appendix Fig.~\ref{fig:app_error_profile} shows a broader error-profile view across runs: most models cluster at low polar miss rates but varying slight miss rates, indicating that the primary challenge is not flipping between the two clear labels but separating Ambivalent from the clear classes. Appendix Fig.~\ref{fig:app_error_composition} further decomposes errors for the best run per (model, training type), making it clear that \texttt{Unknown} dominates the failure mode for weaker or unstable configurations, while the strongest configurations concentrate their remaining mistakes on Ambivalent boundaries.
+
+\subsection{Precision--recall curves (requirement note)}
+The reporting guidelines request precision--recall (PR) curves. Standard PR curves require a continuous confidence score to sweep thresholds (e.g., probabilities, logit margins, or calibrated confidence). Under hosted LLM inference, we only observe discrete labels (plus an explicit \texttt{Unknown} outcome for malformed outputs), and do not have access to per-class probabilities or token-level log-probabilities for every model.
+
+As a result, we report (i) the full confusion matrix (Fig.~\ref{fig:confusion_best}), (ii) per-class precision/recall/F1 for the best run (Table~\ref{tab:per_class_best}), and (iii) macro precision/recall/F1 and \texttt{Unknown} analyses across the run bank. With access to per-class confidence (e.g., via logprob APIs or a calibrated classifier head), we would produce one-vs-rest PR curves per class and micro/macro averaged PR curves as in standard multiclass evaluation.
+
+\begin{figure}[!h]
+  \centering
+  \includegraphics[width=0.8\columnwidth]{confusion_tinker_lora_gpt-oss-20b_r8_base_eval_t05_p07_m100.png}
+  \caption{Confusion matrix for the best run (GPT-OSS-20B LoRA, base prompt, $t{=}0.5$, $p{=}0.7$, max tokens $100$).}
+  \label{fig:confusion_best}
+\end{figure}
+
+\begin{table}[!ht]
+\caption{Per-class metrics for the best run (0\% \texttt{Unknown}).}
+\label{tab:per_class_best}
+\centering
+\begin{tabular}{lccc}
+\toprule
+\textbf{Label} & \textbf{Prec} & \textbf{Rec} & \textbf{F1} \\
+\midrule
+Clear Reply & 75.0 & 49.4 & 59.5 \\
+Clear Non-Reply & 61.9 & 56.5 & 59.1 \\
+Ambivalent & 78.7 & 89.8 & 83.9 \\
+\midrule
+\textbf{Macro avg} & 71.9 & 65.2 & 67.5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\FloatBarrier
+\subsection{Summary}
+Overall, LoRA yields the largest gains under macro-F1 and balanced accuracy while maintaining output validity. Prompting choices also affect performance, but the strongest improvements come from targeted fine-tuning combined with strict output formatting.
+
+
+
+
+
+
+
+\section{Discussion}
+Our results highlight three practical takeaways for deploying LLMs as response-clarity classifiers under class imbalance and strict output formatting. First, LoRA fine-tuning yields the largest and most reliable gains on imbalance-aware metrics (macro-F1 and balanced accuracy) while preserving label-format compliance: our best system (GPT-OSS-20B LoRA, base prompt) reaches 67.51\% macro-F1 with 0\% \texttt{Unknown} and 76.95\% accuracy (Table~\ref{tab:top_configs}). Second, explicitly tracking invalid generations as \texttt{Unknown} captures a critical operational failure mode that is often hidden by standard evaluation; decoding stability and schema adherence directly affect usability because malformed outputs become non-actionable predictions. Third, the cost--quality patterns in our portfolio indicate that smaller, selectively tuned models can be competitive with much larger untuned systems, motivating a staged workflow that screens many configurations before investing in fine-tuning.
+
+\vspace{0.5cm}
+
+The dataset distribution strongly shapes these conclusions. QEvasion is Ambivalent-heavy (66.88\% Ambivalent in our test split), so accuracy can be inflated by majority behavior, whereas macro-F1 and balanced accuracy better reflect minority-class recovery and boundary sensitivity. Consistent with the task definition, the remaining difficulty concentrates on the Ambivalent boundary: in our best configuration we observe no polar errors between the two clear labels (Clear Reply $\leftrightarrow$ Clear Non-Reply) while most residual mistakes involve Ambivalent confusions (Fig.~\ref{fig:confusion_best}). This pattern suggests that ambiguity handling at the boundary, rather than merely scaling model capacity, is the dominant bottleneck for further gains.
+
+\vspace{0.5cm}
+
+Our selection of QEvasion is motivated by its direct alignment with the SemEval response-clarity task and its political interview setting, where evasive answers are common and socially consequential. The same properties that make the dataset realistic also affect system behavior: (i) the Ambivalent-heavy label distribution encourages majority-class shortcuts, (ii) minority-class evaluation is high-variance due to small support, and (iii) subtle linguistic cues (e.g., partial answers, reframing, and deflection) create boundary ambiguity that is difficult to resolve without task-specific adaptation.
+
+\vspace{0.5cm}
+
+Relative to the main QEvasion study, our findings emphasize inference-time robustness under varied decoding settings and strict label extraction. The main paper reports results for both \emph{direct clarity} (the same 3 labels we use) and an \emph{evasion-based clarity} pipeline that predicts a 9-way evasion taxonomy before mapping to clarity labels. In their Table~3, the strongest fine-tuned direct-clarity system is Llama-70B with F1 $\approx$ 0.68, and the strongest evasion-based tuned result is also Llama-70B with F1 $\approx$ 0.682; prompted baselines are lower (e.g., zero-shot ChatGPT direct clarity F1 $\approx$ 0.413 and evasion-based F1 $\approx$ 0.482). These figures are not strictly comparable to our headline score because they are reported under their evaluation setup and include the evasion-based variant, whereas we evaluate on the provided 308-example test split and focus on direct clarity with explicit \texttt{Unknown} accounting. Still, the magnitude comparison is informative: our best 20B-scale LoRA system (macro-F1 67.51\%) is within roughly one point of their best reported 70B tuned performance ($\sim$68--68.2\%), supporting the claim that portfolio-first selection plus targeted LoRA can approach substantially larger models while maintaining strong operational guarantees.
+
+\vspace{0.5cm}
+
+Concretely, our workflow reflects a practical deployment constraint: we first construct a portfolio via targeted inference sweeps (257 configurations), then select candidates based on both quality (macro-F1 / balanced accuracy) and reliability (\texttt{Unknown} near zero), and finally apply LoRA only to those models. This staged procedure reduces training cost and directly addresses the sensitivity to prompting/decoding choices by treating format stability as a first-class selection criterion under hosted inference constraints.
+
+\vspace{0.5cm}
+
+This approach has clear advantages and disadvantages. On the positive side, it is reproducible, cost-aware, and robust to output-format failures because we explicitly model \texttt{Unknown} and prioritize configurations that remain usable under strict parsing. It also avoids fine-tuning blindly by narrowing the candidate set through empirical screening. On the negative side, sweep-based selection can overfit to a small test set if used as the sole decision criterion, and strict output contracts may underestimate a model's true understanding if it fails formatting. Finally, LoRA improves task-specific behavior but introduces additional training/evaluation complexity and the need to manage checkpoints and compatibility across hosted interfaces.
+
+\vspace{0.5cm}
+
+Limitations mainly reflect data support and serving constraints. The minority class is small in the evaluation split (Clear Non-Reply has only 23 test examples), so per-class estimates are noisy and sensitive to a small number of instances. In addition, hosted inference restricts direct control over internal quantization and calibration, which may interact with decoding stability and observed error rates. With more time and resources, we would (i) evaluate on an additional development split to reduce configuration-selection bias, (ii) explore constrained decoding to further suppress invalid outputs without sacrificing minority-class recall, and (iii) test taxonomy-aware or two-stage variants (including the 9-way evasion-based pipeline) to improve Ambivalent-boundary resolution before mapping to the three clarity labels.
+
+
+
+
+
+
+
+
+\section{Conclusion}
+We built a reproducible pipeline for response clarity classification on QEvasion, combining systematic inference sweeps, robust parsing with an explicit \texttt{Unknown} outcome, automated analysis plots, and LoRA fine-tuning. The best LoRA-tuned GPT-OSS-20B configuration achieves 67.51\% macro-F1 with 0\% \texttt{Unknown} and strong cost-effectiveness, demonstrating that targeted adaptation can substantially improve robustness on this politically grounded classification task. Beyond the headline scores, our results show that output validity and decoding stability are first-order concerns for LLM-as-classifier deployments, since invalid generations directly translate into unusable predictions. We also observe that the remaining errors are dominated by Ambivalent boundary confusions rather than polar flips between the two clear labels, indicating that ambiguity handling is the primary bottleneck. Overall, the combination of portfolio-based configuration screening and selective LoRA adaptation provides a practical pathway to strong performance without requiring exhaustive fine-tuning across all candidate models.
+
+\section{Individual Contributions}
+All team members contributed to the project design, experimentation, and report writing. Bilal and Nihat focused on the initial task setup and baseline runs; Kemal and Efe led the inference sweeps across model families and decoding settings; Tuna implemented analysis automation and plot generation. Fine-tuning experiments and debugging (LoRA training, checkpointing, and evaluation consistency) were carried out collaboratively, and all members reviewed the final report.
+
+\appendices
+\section{Supplementary Plots}
+This appendix contains additional analyses that deepen the understanding of model behavior and robustness. In particular, the plots characterize how performance interacts with output validity (\texttt{Unknown}), how decoding parameters such as temperature affect both accuracy-oriented and imbalance-aware metrics, and how metric choice changes model ranking under class imbalance. We also include heatmaps that visualize sensitivity to temperature and top-$p$ across model sizes.
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.75\columnwidth]{macro_f1_vs_unknown.png}
+  \caption{Macro-F1 versus \texttt{Unknown} rate across all inference configurations.
+  \newline\textbf{Explanation:} The most competitive runs cluster near the top-left (high macro-F1, near-zero \texttt{Unknown}), showing that strong performance typically requires consistent, parseable outputs. As \texttt{Unknown} increases, macro-F1 rarely remains high, suggesting that output validity is a practical bottleneck rather than a minor formatting detail. This trend is consistent with the strict label extraction setup, where malformed outputs cannot be credited as correct predictions and instead reduce both reliability and effective accuracy. Practically, this motivates prioritizing configurations that jointly optimize macro-F1 and validity rather than trading validity for marginal gains under permissive decoding.}
+  \label{fig:app_f1_unknown}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.75\columnwidth]{macro_precision_vs_unknown.png}
+  \caption{Macro precision versus \texttt{Unknown} rate across all inference configurations.
+  \newline\textbf{Explanation:} Macro precision is informative about purity of predicted labels, but it can be misleading if interpreted without \texttt{Unknown}: abstaining (producing \texttt{Unknown}) reduces the number of predicted labels and can keep per-label precision relatively stable even when the system is operationally unusable. This is why our selection prioritizes macro-F1 and explicitly enforces low \texttt{Unknown}.}
+  \label{fig:app_macro_prec_unknown}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.65\columnwidth]{metrics_vs_temperature.png}
+  \caption{Effect of decoding temperature on evaluation metrics.
+  \newline\textbf{Explanation:} Across all runs, the fitted linear trends are close to flat (small Pearson $r$), suggesting no strong global linear relationship between temperature and the metrics. However, model-specific sensitivity can still be large: for some models, higher temperature increases output variance and \texttt{Unknown}, while others remain stable. This supports selecting decoding settings per model rather than relying on a one-size-fits-all rule.}
+  \label{fig:app_temp}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.65\columnwidth]{metrics_vs_top_p.png}
+  \caption{Effect of top-$p$ on evaluation metrics.
+  \newline\textbf{Explanation:} Similar to temperature, we do not observe a strong global linear trend in our run bank. This implies that improvements come mainly from model choice, prompt style, and adaptation (LoRA), while decoding settings act as a stability and compliance control knob rather than a direct predictor of performance.}
+  \label{fig:app_top_p}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.95\columnwidth]{top_runs_accuracy.png}
+  \caption{Top configurations ranked by accuracy.
+  \newline\textbf{Explanation:} Several runs appear strong under accuracy even when macro-F1 is not competitive, which is expected under an Ambivalent-heavy test split. This confirms that accuracy can hide weak minority-class behavior and is not sufficient on its own for comparing systems here. In particular, configurations that over-predict the majority class can score well on accuracy while failing to recover \emph{Clear Reply} and \emph{Clear Non-Reply} consistently. Therefore, we treat accuracy as a secondary indicator and rely on macro-F1 and balanced accuracy to evaluate robustness under class imbalance.}
+  \label{fig:app_accuracy}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.95\columnwidth]{top_runs_macro_precision.png}
+  \caption{Top configurations ranked by macro precision.
+  \newline\textbf{Explanation:} Macro precision ranks systems differently than macro-F1 because it emphasizes purity of predicted labels rather than coverage. This is useful for diagnosing whether a model tends to over-predict a class, but should be interpreted together with macro recall (balanced accuracy) and \texttt{Unknown} to avoid preferring abstaining or low-coverage behaviors.}
+  \label{fig:app_top_prec}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.95\columnwidth]{top_runs_balanced_accuracy.png}
+  \caption{Top configurations ranked by balanced accuracy (macro recall).
+  \newline\textbf{Explanation:} Compared to plain accuracy, the ranking shifts toward models that recover all classes more evenly. Strong balanced accuracy tends to align better with macro-F1 leaders, indicating more consistent minority-class recall under class imbalance. This metric penalizes majority-class shortcuts and highlights configurations that maintain recall on both clear labels while still handling Ambivalent effectively. As a result, balanced accuracy serves as a useful cross-check that our top macro-F1 configurations are not achieved through skewed predictions.}
+  \label{fig:app_balanced_accuracy}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.9\columnwidth]{macro_f1_vs_blunt.png}
+  \caption{Macro-F1 versus blunt accuracy.
+  \newline\textbf{Explanation:} Accuracy can be high due to majority-class matching, while macro-F1 remains low if minority classes are ignored. Strong runs separate from the pack by improving minority-class precision/recall without increasing \texttt{Unknown}.}
+  \label{fig:app_f1_blunt}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.9\columnwidth]{macro_precision_vs_blunt.png}
+  \caption{Macro precision versus blunt accuracy.
+  \newline\textbf{Explanation:} Macro precision helps diagnose whether correct predictions are concentrated in one class. Unlike macro-F1, it does not penalize low recall directly, so it is best interpreted alongside balanced accuracy (macro recall).}
+  \label{fig:app_prec_blunt}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.9\columnwidth]{balanced_vs_blunt.png}
+  \caption{Balanced accuracy (macro recall) versus blunt accuracy.
+  \newline\textbf{Explanation:} The weak relationship reflects class imbalance: two runs with similar accuracy can have very different minority-class recall. This is why we treat balanced accuracy and macro-F1 as first-class metrics.}
+  \label{fig:app_balanced_vs_blunt}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{accuracy_vs_cost.png}
+  \caption{Blunt accuracy versus estimated cost per 1k examples.}
+  \label{fig:app_acc_cost}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{macro_precision_vs_cost.png}
+  \caption{Macro precision versus estimated cost per 1k examples.}
+  \label{fig:app_prec_cost}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{pareto_macro_precision_vs_cost.png}
+  \caption{Pareto frontier: macro precision versus estimated cost per 1k examples.}
+  \label{fig:app_pareto_prec_cost}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{paired_nonlora_vs_lora.png}
+  \caption{Paired comparison of Non-LoRA vs LoRA (best run per bucket, zero-shot) across metrics.}
+  \label{fig:app_paired_lora}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{paired_zeroshot_vs_fewshot.png}
+  \caption{Paired comparison of matched zero-shot vs few-shot runs (Non-LoRA only).}
+  \label{fig:app_paired_fs}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{metrics_by_training_type.png}
+  \caption{Metrics by model ``kind'' (training\_type) across all runs.}
+  \label{fig:app_metrics_training_type}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{metrics_by_prompt_style.png}
+  \caption{Metrics by prompt style (base vs reasoned) across all runs.}
+  \label{fig:app_metrics_prompt_style}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{lora_metrics_by_prompt_style.png}
+  \caption{Within LoRA runs: metrics by prompt style (base vs reasoned).}
+  \label{fig:app_lora_prompt_style}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{metrics_by_few_shot.png}
+  \caption{Matched zero-shot vs few-shot comparisons per metric (same model, prompt style, and decoding config).}
+  \label{fig:app_metrics_few_shot}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{error_profile.png}
+  \caption{Error profile across runs: polar miss rate vs slight miss rate (marker size indicates \texttt{Unknown} rate).}
+  \label{fig:app_error_profile}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{best_runs_error_composition.png}
+  \caption{Best run per (model, training type): error composition.}
+  \label{fig:app_error_composition}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.95\columnwidth]{heatmap_macroF1_meta-llama_Llama-3.2-1B_Base_m100.png}
+  \caption{Macro-F1 heatmap for Llama-3.2-1B (base prompt, max tokens 100).
+  \newline\textbf{Explanation:} Performance is highly sensitive to decoding parameters: only a small region of temperature/top-$p$ yields competitive macro-F1. This suggests limited robustness in smaller untuned models and explains why inference settings can dominate outcomes at this scale. Outside the narrow high-performing region, macro-F1 drops sharply, indicating that small models are more vulnerable to sampling-induced instability and format drift under stricter label extraction. This sensitivity motivates either conservative decoding choices or targeted adaptation when relying on compact models.}
+  \label{fig:app_heatmap_1b}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.95\columnwidth]{heatmap_macroF1_meta-llama_Llama-3.2-3B_Base_m100.png}
+  \caption{Macro-F1 heatmap for Llama-3.2-3B (base prompt, max tokens 100).
+  \newline\textbf{Explanation:} The 3B model shows a broader plateau of stable macro-F1 values compared to 1B, indicating improved robustness to decoding choices. This supports the intuition that increased capacity reduces sensitivity to temperature/top-$p$ within the tested range. Even so, the heatmap still shows degradation at suboptimal settings, suggesting that decoding remains a meaningful control knob and that stability is not guaranteed without careful configuration selection.}
+  \label{fig:app_heatmap_3b}
+\end{figure}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{heatmap_macroF1_meta-llama_Llama-3.3-70B-Instruct_Instruction_m100.png}
+  \caption{Macro-F1 heatmap for Llama-3.3-70B Instruct (instruction prompt).
+  \newline\textbf{Explanation:} Even at 70B, macro-F1 changes with temperature/top-$p$; suboptimal settings still hurt performance. This highlights that scale alone does not eliminate inference-time sensitivity, especially when strict output formatting is required. The heatmap indicates that careful decoding selection remains necessary to avoid avoidable quality loss, reinforcing our broader finding that inference configuration is a practical lever alongside model choice and fine-tuning.}
+  \label{fig:app_heatmap_70b}
+\end{figure}
+
+\section{Prompt Templates}
+This section documents the exact prompt strings used in our runs (taken from \texttt{task\_runner.py:build\_prompt} and the few-shot completion helper). All variants share the same label taxonomy and a strict output contract to enable robust parsing.
+
+\subsection{Base (zero-shot)}
+\begin{small}
+\begin{Verbatim}[breaklines=true,breakanywhere=true]
+Classify the clarity of the president's answer as one of:
+- Clear Reply
+- Clear Non-Reply
+- Ambivalent
+
+Output ONLY your answer in this exact format: [[FINAL: <label>]]
+Do not include any other text.
+
+Question: {question}
+
+Answer: {answer}
+
+[[FINAL:
+\end{Verbatim}
+\end{small}
+
+\subsection{Reasoned (zero-shot)}
+\begin{small}
+\begin{Verbatim}[breaklines=true,breakanywhere=true]
+Classify the clarity of the president's answer as one of:
+- Clear Reply
+- Clear Non-Reply
+- Ambivalent
+
+You may think step-by-step, but you MUST end your response with your final answer in this exact format: [[FINAL: <label>]]
+
+Question: {question}
+
+Answer: {answer}
+
+Provide your reasoning (if any), then your final answer:
+\end{Verbatim}
+\end{small}
+
+\subsection{Few-shot (one example per class)}
+In code, the few-shot prefix is formed by concatenating three complete prompt blocks (one per label) followed by their gold completion, separated by blank lines, and then appending the final test prompt block.
+
+\begin{small}
+\begin{Verbatim}[breaklines=true,breakanywhere=true]
+# Base-style few-shot (completion is appended to the trailing "[[FINAL:" marker):
+
+Classify the clarity of the president's answer as one of:
+- Clear Reply
+- Clear Non-Reply
+- Ambivalent
+
+Output ONLY your answer in this exact format: [[FINAL: <label>]]
+Do not include any other text.
+
+Question: {q1}
+
+Answer: {a1}
+
+[[FINAL: Clear Reply]]
+
+Classify the clarity of the president's answer as one of:
+- Clear Reply
+- Clear Non-Reply
+- Ambivalent
+
+Output ONLY your answer in this exact format: [[FINAL: <label>]]
+Do not include any other text.
+
+Question: {q2}
+
+Answer: {a2}
+
+[[FINAL: Clear Non-Reply]]
+
+Classify the clarity of the president's answer as one of:
+- Clear Reply
+- Clear Non-Reply
+- Ambivalent
+
+Output ONLY your answer in this exact format: [[FINAL: <label>]]
+Do not include any other text.
+
+Question: {q3}
+
+Answer: {a3}
+
+[[FINAL: Ambivalent]]
+
+Classify the clarity of the president's answer as one of:
+- Clear Reply
+- Clear Non-Reply
+- Ambivalent
+
+Output ONLY your answer in this exact format: [[FINAL: <label>]]
+Do not include any other text.
+
+Question: {question}
+
+Answer: {answer}
+
+[[FINAL:
+
+# Reasoned-style few-shot is analogous, but each demo ends with:
+# "Provide your reasoning (if any), then your final answer:[[FINAL: <label>]]"
+\end{Verbatim}
+\end{small}
+
+
+\begin{thebibliography}{00}
+\bibitem{thomas2024ineversaidthat}
+K.~Thomas, G.~Filandrianos, M.~Lymperaiou, C.~Zerva, and G.~Stamou, ``I Never Said That'': A dataset, taxonomy and baselines on response clarity classification, \emph{arXiv:2409.13879}, 2024.
+
+\bibitem{dettmers2022llmint8}
+T.~Dettmers, M.~Lewis, Y.~Belkada, and L.~Zettlemoyer, ``LLM.int8(): 8-bit matrix multiplication for transformers at scale,'' in \emph{NeurIPS}, 2022.
+
+\bibitem{liu2023llmfp4}
+S.~Liu, Z.~Liu, X.~Huang, P.~Dong, and K.-T.~Cheng, ``LLM-FP4: 4-bit floating-point quantized transformers,'' in \emph{EMNLP}, 2023.
+
+\bibitem{lee2023localtemperature}
+D.~Lee, G.~Kim, J.~Han, T.~Hong, Y.-R.~Kim, S.~J.~Choi, and N.~L.~Zhang, ``Local Temperature Beam Search: Avoid neural text degeneration via enhanced calibration,'' in \emph{Findings of ACL}, 2023.
+
+\bibitem{xie2024adaptivetemperature}
+J.~Xie, A.~S.~Chen, Y.~Lee, E.~Mitchell, and C.~Finn, ``Calibrating language models with adaptive temperature scaling,'' in \emph{EMNLP}, 2024.
+
+\bibitem{hu2021lora}
+E.~Hu, Y.~Shen, P.~Wallis, Z.~Allen-Zhu, Y.~Li, S.~Wang, L.~Wang, and W.~Chen, ``LoRA: Low-rank adaptation of large language models,'' \emph{arXiv:2106.09685}, 2021.
+
+\bibitem{thinkingmachines_tinker}
+Thinking Machines, ``Tinker.'' [Online]. Available: \url{https://thinkingmachines.ai/tinker/}. Accessed: 2025-12-25.
+
+\end{thebibliography}
+
+\end{document}

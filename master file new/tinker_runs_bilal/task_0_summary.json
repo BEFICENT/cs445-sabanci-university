@@ -1,0 +1,1802 @@
+[
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_1b_base_base_t00_p10_m100",
+    "model": "meta-llama/Llama-3.2-1B",
+    "notes": "Compact base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 22,
+    "accuracy": 0.07142857142857142,
+    "records_path": "tinker_runs\\bilal_llama3_1b_base_base_t00_p10_m100.task0.jsonl",
+    "runtime_sec": 228.0801329612732,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_1b_base_base_t00_p09_m100",
+    "model": "meta-llama/Llama-3.2-1B",
+    "notes": "Compact base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 26,
+    "accuracy": 0.08441558441558442,
+    "records_path": "tinker_runs\\bilal_llama3_1b_base_base_t00_p09_m100.task0.jsonl",
+    "runtime_sec": 285.9084393978119,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_1b_base_base_t00_p07_m100",
+    "model": "meta-llama/Llama-3.2-1B",
+    "notes": "Compact base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 36,
+    "accuracy": 0.11688311688311688,
+    "records_path": "tinker_runs\\bilal_llama3_1b_base_base_t00_p07_m100.task0.jsonl",
+    "runtime_sec": 263.5802946090698,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_1b_base_base_t05_p10_m100",
+    "model": "meta-llama/Llama-3.2-1B",
+    "notes": "Compact base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 60,
+    "accuracy": 0.19480519480519481,
+    "records_path": "tinker_runs\\bilal_llama3_1b_base_base_t05_p10_m100.task0.jsonl",
+    "runtime_sec": 252.3641483783722,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_1b_base_base_t05_p09_m100",
+    "model": "meta-llama/Llama-3.2-1B",
+    "notes": "Compact base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 58,
+    "accuracy": 0.18831168831168832,
+    "records_path": "tinker_runs\\bilal_llama3_1b_base_base_t05_p09_m100.task0.jsonl",
+    "runtime_sec": 259.4317960739136,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_1b_base_base_t05_p07_m100",
+    "model": "meta-llama/Llama-3.2-1B",
+    "notes": "Compact base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 69,
+    "accuracy": 0.22402597402597402,
+    "records_path": "tinker_runs\\bilal_llama3_1b_base_base_t05_p07_m100.task0.jsonl",
+    "runtime_sec": 266.01551699638367,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_1b_base_base_t08_p10_m100",
+    "model": "meta-llama/Llama-3.2-1B",
+    "notes": "Compact base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 40,
+    "accuracy": 0.12987012987012986,
+    "records_path": "tinker_runs\\bilal_llama3_1b_base_base_t08_p10_m100.task0.jsonl",
+    "runtime_sec": 259.0597491264343,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_1b_base_base_t08_p09_m100",
+    "model": "meta-llama/Llama-3.2-1B",
+    "notes": "Compact base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 51,
+    "accuracy": 0.16558441558441558,
+    "records_path": "tinker_runs\\bilal_llama3_1b_base_base_t08_p09_m100.task0.jsonl",
+    "runtime_sec": 282.2626094818115,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_1b_base_base_t08_p07_m100",
+    "model": "meta-llama/Llama-3.2-1B",
+    "notes": "Compact base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 52,
+    "accuracy": 0.16883116883116883,
+    "records_path": "tinker_runs\\bilal_llama3_1b_base_base_t08_p07_m100.task0.jsonl",
+    "runtime_sec": 289.31257486343384,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_1b_base_base_t12_p10_m100",
+    "model": "meta-llama/Llama-3.2-1B",
+    "notes": "Compact base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 10,
+    "accuracy": 0.032467532467532464,
+    "records_path": "tinker_runs\\bilal_llama3_1b_base_base_t12_p10_m100.task0.jsonl",
+    "runtime_sec": 244.55208492279053,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_1b_base_base_t12_p09_m100",
+    "model": "meta-llama/Llama-3.2-1B",
+    "notes": "Compact base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 18,
+    "accuracy": 0.05844155844155844,
+    "records_path": "tinker_runs\\bilal_llama3_1b_base_base_t12_p09_m100.task0.jsonl",
+    "runtime_sec": 233.28645777702332,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_1b_base_base_t12_p07_m100",
+    "model": "meta-llama/Llama-3.2-1B",
+    "notes": "Compact base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 25,
+    "accuracy": 0.08116883116883117,
+    "records_path": "tinker_runs\\bilal_llama3_1b_base_base_t12_p07_m100.task0.jsonl",
+    "runtime_sec": 239.13596749305725,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_3b_base_base_t00_p10_m100",
+    "model": "meta-llama/Llama-3.2-3B",
+    "notes": "Small base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 104,
+    "accuracy": 0.33766233766233766,
+    "records_path": "tinker_runs\\bilal_llama3_3b_base_base_t00_p10_m100.task0.jsonl",
+    "runtime_sec": 246.77423858642578,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_3b_base_base_t00_p09_m100",
+    "model": "meta-llama/Llama-3.2-3B",
+    "notes": "Small base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 119,
+    "accuracy": 0.38636363636363635,
+    "records_path": "tinker_runs\\bilal_llama3_3b_base_base_t00_p09_m100.task0.jsonl",
+    "runtime_sec": 248.1097493171692,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_3b_base_base_t00_p07_m100",
+    "model": "meta-llama/Llama-3.2-3B",
+    "notes": "Small base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 133,
+    "accuracy": 0.4318181818181818,
+    "records_path": "tinker_runs\\bilal_llama3_3b_base_base_t00_p07_m100.task0.jsonl",
+    "runtime_sec": 271.8026740550995,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_3b_base_base_t05_p10_m100",
+    "model": "meta-llama/Llama-3.2-3B",
+    "notes": "Small base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 110,
+    "accuracy": 0.35714285714285715,
+    "records_path": "tinker_runs\\bilal_llama3_3b_base_base_t05_p10_m100.task0.jsonl",
+    "runtime_sec": 256.22698187828064,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_3b_base_base_t05_p09_m100",
+    "model": "meta-llama/Llama-3.2-3B",
+    "notes": "Small base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 113,
+    "accuracy": 0.36688311688311687,
+    "records_path": "tinker_runs\\bilal_llama3_3b_base_base_t05_p09_m100.task0.jsonl",
+    "runtime_sec": 231.0246822834015,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_3b_base_base_t05_p07_m100",
+    "model": "meta-llama/Llama-3.2-3B",
+    "notes": "Small base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 103,
+    "accuracy": 0.3344155844155844,
+    "records_path": "tinker_runs\\bilal_llama3_3b_base_base_t05_p07_m100.task0.jsonl",
+    "runtime_sec": 245.0412654876709,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_3b_base_base_t08_p10_m100",
+    "model": "meta-llama/Llama-3.2-3B",
+    "notes": "Small base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 118,
+    "accuracy": 0.38311688311688313,
+    "records_path": "tinker_runs\\bilal_llama3_3b_base_base_t08_p10_m100.task0.jsonl",
+    "runtime_sec": 238.50412273406982,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_3b_base_base_t08_p09_m100",
+    "model": "meta-llama/Llama-3.2-3B",
+    "notes": "Small base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 132,
+    "accuracy": 0.42857142857142855,
+    "records_path": "tinker_runs\\bilal_llama3_3b_base_base_t08_p09_m100.task0.jsonl",
+    "runtime_sec": 272.58218002319336,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_3b_base_base_t08_p07_m100",
+    "model": "meta-llama/Llama-3.2-3B",
+    "notes": "Small base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 106,
+    "accuracy": 0.34415584415584416,
+    "records_path": "tinker_runs\\bilal_llama3_3b_base_base_t08_p07_m100.task0.jsonl",
+    "runtime_sec": 228.08577823638916,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_3b_base_base_t12_p10_m100",
+    "model": "meta-llama/Llama-3.2-3B",
+    "notes": "Small base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 80,
+    "accuracy": 0.2597402597402597,
+    "records_path": "tinker_runs\\bilal_llama3_3b_base_base_t12_p10_m100.task0.jsonl",
+    "runtime_sec": 234.62062668800354,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_3b_base_base_t12_p09_m100",
+    "model": "meta-llama/Llama-3.2-3B",
+    "notes": "Small base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 83,
+    "accuracy": 0.2694805194805195,
+    "records_path": "tinker_runs\\bilal_llama3_3b_base_base_t12_p09_m100.task0.jsonl",
+    "runtime_sec": 218.80224418640137,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_3b_base_base_t12_p07_m100",
+    "model": "meta-llama/Llama-3.2-3B",
+    "notes": "Small base",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 102,
+    "accuracy": 0.33116883116883117,
+    "records_path": "tinker_runs\\bilal_llama3_3b_base_base_t12_p07_m100.task0.jsonl",
+    "runtime_sec": 236.07627320289612,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_base_t00_p10_m100",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 103,
+    "accuracy": 0.3344155844155844,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_base_t00_p10_m100.task0.jsonl",
+    "runtime_sec": 244.62511157989502,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_base_t00_p09_m100",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 107,
+    "accuracy": 0.3474025974025974,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_base_t00_p09_m100.task0.jsonl",
+    "runtime_sec": 248.32903575897217,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_base_t00_p07_m100",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 94,
+    "accuracy": 0.3051948051948052,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_base_t00_p07_m100.task0.jsonl",
+    "runtime_sec": 222.86522150039673,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_base_t05_p10_m100",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 98,
+    "accuracy": 0.3181818181818182,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_base_t05_p10_m100.task0.jsonl",
+    "runtime_sec": 242.02574181556702,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_base_t05_p09_m100",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 87,
+    "accuracy": 0.2824675324675325,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_base_t05_p09_m100.task0.jsonl",
+    "runtime_sec": 232.94634366035461,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_base_t05_p07_m100",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 79,
+    "accuracy": 0.2564935064935065,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_base_t05_p07_m100.task0.jsonl",
+    "runtime_sec": 213.11532497406006,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_base_t08_p10_m100",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 97,
+    "accuracy": 0.31493506493506496,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_base_t08_p10_m100.task0.jsonl",
+    "runtime_sec": 225.16422724723816,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_base_t08_p09_m100",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 91,
+    "accuracy": 0.29545454545454547,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_base_t08_p09_m100.task0.jsonl",
+    "runtime_sec": 230.05490446090698,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_base_t08_p07_m100",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 83,
+    "accuracy": 0.2694805194805195,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_base_t08_p07_m100.task0.jsonl",
+    "runtime_sec": 221.99917435646057,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_base_t12_p10_m100",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 101,
+    "accuracy": 0.32792207792207795,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_base_t12_p10_m100.task0.jsonl",
+    "runtime_sec": 228.14437890052795,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_base_t12_p09_m100",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 115,
+    "accuracy": 0.37337662337662336,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_base_t12_p09_m100.task0.jsonl",
+    "runtime_sec": 222.6935908794403,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_base_t12_p07_m100",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 93,
+    "accuracy": 0.30194805194805197,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_base_t12_p07_m100.task0.jsonl",
+    "runtime_sec": 219.2091522216797,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_reasoned_t00_p10_m1000",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 131,
+    "accuracy": 0.4253246753246753,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_reasoned_t00_p10_m1000.task0.jsonl",
+    "runtime_sec": 967.4516220092773,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_reasoned_t00_p09_m1000",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 147,
+    "accuracy": 0.4772727272727273,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_reasoned_t00_p09_m1000.task0.jsonl",
+    "runtime_sec": 706.1408047676086,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_reasoned_t00_p07_m1000",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 143,
+    "accuracy": 0.4642857142857143,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_reasoned_t00_p07_m1000.task0.jsonl",
+    "runtime_sec": 650.5670831203461,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_reasoned_t03_p10_m1000",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 135,
+    "accuracy": 0.4383116883116883,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_reasoned_t03_p10_m1000.task0.jsonl",
+    "runtime_sec": 618.2753093242645,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_reasoned_t03_p09_m1000",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 136,
+    "accuracy": 0.44155844155844154,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_reasoned_t03_p09_m1000.task0.jsonl",
+    "runtime_sec": 644.0825834274292,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_reasoned_t03_p07_m1000",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 137,
+    "accuracy": 0.4448051948051948,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_reasoned_t03_p07_m1000.task0.jsonl",
+    "runtime_sec": 614.8382241725922,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_reasoned_t06_p10_m1000",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 139,
+    "accuracy": 0.4512987012987013,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_reasoned_t06_p10_m1000.task0.jsonl",
+    "runtime_sec": 609.1731700897217,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_reasoned_t06_p09_m1000",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 152,
+    "accuracy": 0.4935064935064935,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_reasoned_t06_p09_m1000.task0.jsonl",
+    "runtime_sec": 601.1784975528717,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_reasoned_t06_p07_m1000",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 154,
+    "accuracy": 0.5,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_reasoned_t06_p07_m1000.task0.jsonl",
+    "runtime_sec": 636.1195423603058,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_reasoned_t10_p10_m1000",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 137,
+    "accuracy": 0.4448051948051948,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_reasoned_t10_p10_m1000.task0.jsonl",
+    "runtime_sec": 947.9812047481537,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_reasoned_t10_p09_m1000",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 154,
+    "accuracy": 0.5,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_reasoned_t10_p09_m1000.task0.jsonl",
+    "runtime_sec": 698.4787697792053,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_8b_instruct_reasoned_t10_p07_m1000",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "notes": "Llama3 instruct small",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 159,
+    "accuracy": 0.5162337662337663,
+    "records_path": "tinker_runs\\bilal_llama3_8b_instruct_reasoned_t10_p07_m1000.task0.jsonl",
+    "runtime_sec": 639.827691078186,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_base_t00_p10_m100",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 163,
+    "accuracy": 0.5292207792207793,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_base_t00_p10_m100.task0.jsonl",
+    "runtime_sec": 275.59988808631897,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_base_t00_p09_m100",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 164,
+    "accuracy": 0.5324675324675324,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_base_t00_p09_m100.task0.jsonl",
+    "runtime_sec": 270.00252985954285,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_base_t00_p07_m100",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 171,
+    "accuracy": 0.5551948051948052,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_base_t00_p07_m100.task0.jsonl",
+    "runtime_sec": 275.63410234451294,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_base_t05_p10_m100",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 170,
+    "accuracy": 0.551948051948052,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_base_t05_p10_m100.task0.jsonl",
+    "runtime_sec": 281.86786127090454,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_base_t05_p09_m100",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 184,
+    "accuracy": 0.5974025974025974,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_base_t05_p09_m100.task0.jsonl",
+    "runtime_sec": 253.32163619995117,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_base_t05_p07_m100",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 184,
+    "accuracy": 0.5974025974025974,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_base_t05_p07_m100.task0.jsonl",
+    "runtime_sec": 277.7094967365265,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_base_t08_p10_m100",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 165,
+    "accuracy": 0.5357142857142857,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_base_t08_p10_m100.task0.jsonl",
+    "runtime_sec": 285.77455973625183,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_base_t08_p09_m100",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 175,
+    "accuracy": 0.5681818181818182,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_base_t08_p09_m100.task0.jsonl",
+    "runtime_sec": 277.49144315719604,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_base_t08_p07_m100",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 180,
+    "accuracy": 0.5844155844155844,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_base_t08_p07_m100.task0.jsonl",
+    "runtime_sec": 256.35448575019836,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_base_t12_p10_m100",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 158,
+    "accuracy": 0.512987012987013,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_base_t12_p10_m100.task0.jsonl",
+    "runtime_sec": 302.3261830806732,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_base_t12_p09_m100",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 166,
+    "accuracy": 0.538961038961039,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_base_t12_p09_m100.task0.jsonl",
+    "runtime_sec": 270.77139234542847,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_base_t12_p07_m100",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 181,
+    "accuracy": 0.5876623376623377,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_base_t12_p07_m100.task0.jsonl",
+    "runtime_sec": 292.00511384010315,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_reasoned_t00_p10_m1000",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 140,
+    "accuracy": 0.45454545454545453,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_reasoned_t00_p10_m1000.task0.jsonl",
+    "runtime_sec": 2214.8916149139404,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_reasoned_t00_p09_m1000",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 128,
+    "accuracy": 0.4155844155844156,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_reasoned_t00_p09_m1000.task0.jsonl",
+    "runtime_sec": 2162.967443704605,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_reasoned_t00_p07_m1000",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 130,
+    "accuracy": 0.42207792207792205,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_reasoned_t00_p07_m1000.task0.jsonl",
+    "runtime_sec": 2034.3799178600311,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_reasoned_t03_p10_m1000",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 130,
+    "accuracy": 0.42207792207792205,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_reasoned_t03_p10_m1000.task0.jsonl",
+    "runtime_sec": 1898.6822159290314,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_reasoned_t03_p09_m1000",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 122,
+    "accuracy": 0.3961038961038961,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_reasoned_t03_p09_m1000.task0.jsonl",
+    "runtime_sec": 1940.9104092121124,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_reasoned_t03_p07_m1000",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 129,
+    "accuracy": 0.41883116883116883,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_reasoned_t03_p07_m1000.task0.jsonl",
+    "runtime_sec": 1889.0312943458557,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_reasoned_t06_p10_m1000",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 125,
+    "accuracy": 0.40584415584415584,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_reasoned_t06_p10_m1000.task0.jsonl",
+    "runtime_sec": 2060.256434440613,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_reasoned_t06_p09_m1000",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 117,
+    "accuracy": 0.37987012987012986,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_reasoned_t06_p09_m1000.task0.jsonl",
+    "runtime_sec": 2223.9913926124573,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_reasoned_t06_p07_m1000",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 122,
+    "accuracy": 0.3961038961038961,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_reasoned_t06_p07_m1000.task0.jsonl",
+    "runtime_sec": 1926.0345056056976,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_reasoned_t10_p10_m1000",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 131,
+    "accuracy": 0.4253246753246753,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_reasoned_t10_p10_m1000.task0.jsonl",
+    "runtime_sec": 2086.7454068660736,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_reasoned_t10_p09_m1000",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 130,
+    "accuracy": 0.42207792207792205,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_reasoned_t10_p09_m1000.task0.jsonl",
+    "runtime_sec": 2222.4495854377747,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 0,
+    "teammate": "Bilal",
+    "run_name": "bilal_llama3_70b_instruct_reasoned_t10_p07_m1000",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "notes": "Llama3 instruct large",
+    "training_type": "Instruction",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 128,
+    "accuracy": 0.4155844155844156,
+    "records_path": "tinker_runs\\bilal_llama3_70b_instruct_reasoned_t10_p07_m1000.task0.jsonl",
+    "runtime_sec": 2077.707178592682,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  }
+]

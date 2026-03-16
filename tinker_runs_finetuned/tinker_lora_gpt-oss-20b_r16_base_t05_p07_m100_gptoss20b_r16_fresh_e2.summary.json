@@ -1,0 +1,55 @@
+[
+  {
+    "task_index": 1,
+    "teammate": "Tinker-LoRA",
+    "run_name": "tinker_lora_gpt-oss-20b_r16_base_t05_p07_m100_gptoss20b_r16_fresh_e2",
+    "model": "openai/gpt-oss-20b",
+    "notes": "LoRA via Tinker training_client (rank=16)",
+    "training_type": "LoRA",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 224,
+    "accuracy": 0.7272727272727273,
+    "records_path": "tinker_runs_finetuned\\tinker_lora_gpt-oss-20b_r16_base_t05_p07_m100_gptoss20b_r16_fresh_e2.task1.jsonl",
+    "runtime_sec": 832.0087299346924,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\\n\\n"
+      ]
+    },
+    "training_params": {
+      "eval_only": false,
+      "checkpoint_tag": "gptoss20b_r16_fresh_e2",
+      "checkpoint_prefix": "tinker_lora_gpt-oss-20b_r16_base_t05_p07_m100_gptoss20b_r16_fresh_e2-gptoss20b_r16_fresh_e2",
+      "final_sampler_checkpoint_path": "tinker://6c1a9b6d-c974-551f-b643-35473f38dcaf:train:0/sampler_weights/tinker_lora_gpt-oss-20b_r16_base_t05_p07_m100_gptoss20b_r16_fresh_e2-gptoss20b_r16_fresh_e2-final",
+      "final_training_checkpoint_path": "tinker://6c1a9b6d-c974-551f-b643-35473f38dcaf:train:0/weights/gptoss20b_r16_fresh_e2_train",
+      "training_run_id": "6c1a9b6d-c974-551f-b643-35473f38dcaf:train:0",
+      "rank": 16,
+      "seed": 42,
+      "train_mlp": true,
+      "train_attn": true,
+      "train_unembed": true,
+      "learning_rate": 0.0001,
+      "weight_decay": 0.0,
+      "grad_clip_norm": 1.0,
+      "epochs": 2.0,
+      "batch_size": 8,
+      "balanced": true,
+      "train_time_sec": 6610.8142964839935,
+      "class_counts": {
+        "Clear Reply": 1052,
+        "Clear Non-Reply": 356,
+        "Ambivalent": 2040
+      },
+      "removed_test_overlap_count": 0,
+      "saved_state_path": "tinker://6c1a9b6d-c974-551f-b643-35473f38dcaf:train:0/weights/gptoss20b_r16_fresh_e2_train",
+      "saved_epoch_paths": []
+    }
+  }
+]

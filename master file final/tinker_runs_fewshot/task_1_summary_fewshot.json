@@ -1,0 +1,106 @@
+[
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_base_t05_p07_m100_fs1pc",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 162,
+    "accuracy": 0.525974025974026,
+    "records_path": "tinker_runs_fewshot\\nihat_gptoss_20b_base_t05_p07_m100_fs1pc.task1.jsonl",
+    "runtime_sec": 240.21766257286072,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    },
+    "few_shot": {
+      "enabled": true,
+      "split": "train",
+      "per_class": 1,
+      "strategy": "shortest_chars",
+      "seed": 42,
+      "examples": [
+        {
+          "dataset_index": 837,
+          "gold_label": "Clear Reply",
+          "question": "May 1 deadline?",
+          "answer": "No."
+        },
+        {
+          "dataset_index": 429,
+          "gold_label": "Clear Non-Reply",
+          "question": "Payment",
+          "answer": "The what?"
+        },
+        {
+          "dataset_index": 2022,
+          "gold_label": "Ambivalent",
+          "question": "What can you do?",
+          "answer": "Yes."
+        }
+      ]
+    }
+  },
+  {
+    "task_index": 1,
+    "teammate": "Nihat",
+    "run_name": "nihat_gptoss_20b_reasoned_t06_p09_m1000_fs1pc",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Smaller GPT-OSS",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 138,
+    "accuracy": 0.44805194805194803,
+    "records_path": "tinker_runs_fewshot\\nihat_gptoss_20b_reasoned_t06_p09_m1000_fs1pc.task1.jsonl",
+    "runtime_sec": 1103.9849171638489,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    },
+    "few_shot": {
+      "enabled": true,
+      "split": "train",
+      "per_class": 1,
+      "strategy": "shortest_chars",
+      "seed": 42,
+      "examples": [
+        {
+          "dataset_index": 837,
+          "gold_label": "Clear Reply",
+          "question": "May 1 deadline?",
+          "answer": "No."
+        },
+        {
+          "dataset_index": 429,
+          "gold_label": "Clear Non-Reply",
+          "question": "Payment",
+          "answer": "The what?"
+        },
+        {
+          "dataset_index": 2022,
+          "gold_label": "Ambivalent",
+          "question": "What can you do?",
+          "answer": "Yes."
+        }
+      ]
+    }
+  }
+]

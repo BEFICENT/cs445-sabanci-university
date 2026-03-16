@@ -1,0 +1,239 @@
+Loaded 3448 train rows and 308 test rows.
+Label set (train): ['Ambivalent', 'Clear Non-Reply', 'Clear Reply']
+Helper functions ready; length features were added for both splits.
+Row counts:
+train    3448
+test      308
+dtype: int64
+
+Feature names and dtypes (train):
+                                     feature   dtype
+question                            question  object
+interview_question        interview_question  object
+interview_answer            interview_answer  object
+president                          president  object
+date                                    date  object
+url                                      url  object
+inaudible                          inaudible    bool
+multiple_questions        multiple_questions    bool
+affirmative_questions  affirmative_questions    bool
+gpt3.5_summary                gpt3.5_summary  object
+clarity_label                  clarity_label  object
+label                                  label  object
+
+Sample rows (train, key columns):
+                                                                                                                                                                 question  ... affirmative_questions
+0                                                  How would you respond to the accusation that the United States is containing China while pushing for diplomatic talks?  ...                 False
+1                                                      Do you think President Xi is being sincere about getting the relationship back on track as he bans Apple in China?  ...                 False
+2   Do you believe the country's slowdown and growth could risk destabilizing the global economy or cause China to be more aggressive defensively, including with Taiwan?  ...                 False
+3                              Are you worried about the meeting between President Putin and Kim Jong Un, if that could mean Russia has more gains in the war in Ukraine?  ...                 False
+4                                                                                      Is the President's engagement with Asian countries a sign of a cold war mentality?  ...                 False
+
+[5 rows x 7 columns]
+
+Missing counts (including blanks):
+                    missing_train  missing_test
+question                        0             0
+interview_question              0             0
+interview_answer                0             0
+label                           0             0
+president                       0           308
+date                            0           308
+
+Duplicate questions in train: 62
+Duplicates on (question, president, date): 61
+Unique labels (train): ['Ambivalent', 'Clear Non-Reply', 'Clear Reply']
+
+Label summary table:
+                 count_train  percent_train  count_test  percent_test
+label                                                                
+Ambivalent              2040          59.16         206         66.88
+Clear Reply             1052          30.51          79         25.65
+Clear Non-Reply          356          10.32          23          7.47
+
+Most frequent label: Ambivalent (2040)
+Least frequent label: Clear Non-Reply (356)
+Distribution looks heavily imbalanced.
+Token length stats (train):
+min        1.000000
+max       80.000000
+mean      14.462007
+median    12.000000
+std        8.833190
+Name: question_token_len, dtype: float64
+
+Token length stats (test):
+min        3.000000
+max       66.000000
+mean      15.259740
+median    14.000000
+std        8.987726
+Name: question_token_len, dtype: float64
+
+Train length distribution (token bins):
+question_token_len
+0-5       339
+6-10     1001
+11-20    1440
+21-40     613
+41+        55
+Name: count, dtype: int64
+
+Test length distribution (token bins):
+question_token_len
+0-5       30
+6-10      77
+11-20    134
+21-40     62
+41+        5
+Name: count, dtype: int64
+
+Mean/median question length by label (train):
+                      mean  median  count
+label                                    
+Ambivalent       15.300980    14.0   2040
+Clear Reply      13.454373    12.0   1052
+Clear Non-Reply  12.632022    11.0    356
+
+Question identical to interview_question in train: 0.000
+Examples where question differs from interview_question:
+                                                                                                                                                                 question                                                                                                                                                                                       interview_question
+0                                                  How would you respond to the accusation that the United States is containing China while pushing for diplomatic talks?  Q. Of the Biden administration. And accused the United States of containing China while pushing for diplomatic talks.How would you respond to that? And do you think President Xi is being sincere a...
+1                                                      Do you think President Xi is being sincere about getting the relationship back on track as he bans Apple in China?  Q. Of the Biden administration. And accused the United States of containing China while pushing for diplomatic talks.How would you respond to that? And do you think President Xi is being sincere a...
+2   Do you believe the country's slowdown and growth could risk destabilizing the global economy or cause China to be more aggressive defensively, including with Taiwan?  Q. No worries. Do you believe the country's slowdown and growth could risk destabilizing the global economy or cause China to be more aggressive defensively, including with Taiwan?And separately, ...
+       label_group  ...                date
+0       Ambivalent  ...   November 14, 2012
+1       Ambivalent  ...   November 17, 2016
+2       Ambivalent  ...   November 24, 2015
+3  Clear Non-Reply  ...     August 09, 2013
+4  Clear Non-Reply  ...  September 16, 2020
+5  Clear Non-Reply  ...       June 29, 2011
+6      Clear Reply  ...   November 02, 2021
+7      Clear Reply  ...   December 20, 2013
+8      Clear Reply  ...      March 13, 2020
+
+[9 rows x 5 columns]
+Unique presidents (train): ['Barack Obama', 'Donald J. Trump', 'George W. Bush', 'Joseph R. Biden']
+Unique presidents (test): []
+
+President distribution (train vs test):
+                 count_train  percent_train  count_test  percent_test
+president                                                            
+Donald J. Trump         1325          38.43         0.0           0.0
+Barack Obama            1010          29.29         0.0           0.0
+George W. Bush           714          20.71         0.0           0.0
+Joseph R. Biden          399          11.57         0.0           0.0
+Label distribution within each president (train, %):
+label            Ambivalent  Clear Non-Reply  Clear Reply
+president                                                
+Barack Obama           68.1              9.5         22.4
+Donald J. Trump        55.6             11.8         32.6
+George W. Bush         57.0              8.7         34.3
+Joseph R. Biden        52.1             10.5         37.3
+
+Train date range: 2006-10-25 to 2023-09-10
+Test date range: NaT to NaT
+Train counts by year:
+date
+2006    102
+2007    327
+2008    257
+2009    147
+2010    117
+2011    127
+2012     86
+2013    130
+2014    140
+2015    113
+2016    154
+2017     76
+2018    400
+2019    240
+2020    633
+2021    119
+2022    181
+2023     99
+Name: count, dtype: int64
+
+Unique urls in train: 287
+Questions per url --- mean: 12.01, median: 9.0, min: 1, max: 117
+Largest press conferences (top 5 by question count):
+url
+https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-washington-dc               117
+https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore     70
+https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1269                         67
+https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-hanoi-vietnam                60
+https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-osaka-japan                  45
+Name: count, dtype: int64
+
+Flag distribution for inaudible:
+           count  percent
+inaudible                
+False       3403    98.69
+True          45     1.31
+Label mix by flag value (%):
+label      Ambivalent  Clear Non-Reply  Clear Reply
+inaudible                                          
+False            59.2             10.4         30.4
+True             60.0              4.4         35.6
+
+Flag distribution for multiple_questions:
+                    count  percent
+multiple_questions                
+False                3362    97.51
+True                   86     2.49
+Label mix by flag value (%):
+label               Ambivalent  Clear Non-Reply  Clear Reply
+multiple_questions                                          
+False                     58.8             10.4         30.8
+True                      72.1              7.0         20.9
+
+Flag distribution for affirmative_questions:
+                       count  percent
+affirmative_questions                
+False                   2676    77.61
+True                     772    22.39
+Label mix by flag value (%):
+label                  Ambivalent  Clear Non-Reply  Clear Reply
+affirmative_questions                                          
+False                        60.5              9.6         29.9
+True                         54.5             12.8         32.6
+Label percentage comparison (train vs test):
+                 train_percent  test_percent
+label                                       
+Ambivalent               59.16         66.88
+Clear Reply              30.51         25.65
+Clear Non-Reply          10.32          7.47
+
+Question length comparison (tokens):
+       mean_tokens  median_tokens
+train    14.462007           12.0
+test     15.259740           14.0
+
+President distribution comparison (percent):
+                 train_percent  test_percent
+president                                   
+Barack Obama             29.29           0.0
+Donald J. Trump          38.43           0.0
+George W. Bush           20.71           0.0
+Joseph R. Biden          11.57           0.0
+
+Date ranges:
+   split   min_date   max_date
+0  train 2006-10-25 2023-09-10
+1   test        NaT        NaT
+Train=3448 rows, Test=308 rows; target column is clarity_label (Task 1: Clear Reply / Ambivalent / Clear Non-Reply).
+Label balance (train): majority Ambivalent (2040), minority Clear Non-Reply (356), distribution is heavily imbalanced.
+Questions are typically 14.5 tokens on average (median 12.0); some labels (see table above) correlate with longer texts.
+Presidents skew toward Donald J. Trump in train and N/A in test; see tables above for per-president label mix.
+Date coverage spans 2006-10-25 to 2023-09-10 in train and N/A to N/A in test; look for temporal shift if deploying models.
+Flags (train) true-rates: inaudible 1.31%, multiple_questions 2.49%, affirmative_questions 22.39%.
+Train vs test: text length and president mix are similar; rely on train-based distributions for label insights.
+---
+Plain-language explanation
+- Size and labels: Train has 3,448 questions; test has 308. Each question is tagged with a clarity label: Ambivalent (most common), Clear Reply, or Clear Non-Reply (least common). The labels are imbalanced, so a model could lean toward predicting Ambivalent unless balanced.
+- Text length: Questions are short—about 14–15 words on average. Test questions are a bit longer than train. Most questions fall in the 6–20 word range.
+- Data quality: No missing text in train; test is missing president/date info, so those comparisons are limited. There are some duplicate questions (about 60).
+- Presidents and dates: Train questions mainly come from Trump, then Obama, Bush, and Biden, spanning 2006–2023. Test split has no president or date data, so we can’t check time shift there.
+- Flags: “inaudible” is rare (~1%), “multiple questions” rare (~2.5%), “affirmative questions” is common (~22%). Flag mixtures of labels are similar to the overall distribution.
+- Train vs test: Question lengths look similar; label percentages differ mainly because test labels are all Ambivalent/Clear split provided by metadata. Since test lacks presidents/dates, use train distributions as your reference.

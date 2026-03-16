@@ -1,0 +1,62 @@
+[
+  {
+    "task_index": 1,
+    "teammate": "Tinker-LoRA",
+    "run_name": "tinker_lora_gpt-oss-20b_r8_base_eval_t05_p07_m100",
+    "model": "openai/gpt-oss-20b",
+    "notes": "LoRA via Tinker training_client (rank=8)",
+    "training_type": "LoRA",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 237,
+    "accuracy": 0.7694805194805194,
+    "records_path": "tinker_runs_finetuned\\tinker_lora_gpt-oss-20b_r8_base_eval_t05_p07_m100.task1.jsonl",
+    "runtime_sec": 491.63852190971375,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\\n\\n"
+      ]
+    },
+    "training_params": {
+      "mode": "convert_only",
+      "eval_only": true,
+      "conversion_only": true,
+      "did_update_weights": false,
+      "resume_from": "tinker://0a0d56c4-fc69-53db-b7f2-14619f8bf00c:train:0/weights/tinker_lora_gpt-oss-20b_r8_base_t05_p07_m100-gptoss20b_r8_e2_bal_base_t05_p07-final",
+      "eval_from": null,
+      "inherited_hint_balanced": true,
+      "checkpoint_tag": "gptoss20b_base_convert",
+      "checkpoint_prefix": "tinker_lora_gpt-oss-20b_r8_base_eval_t05_p07_m100-gptoss20b_base_convert",
+      "final_sampler_checkpoint_path": "tinker://f63e46e3-6610-5486-a14e-67350e7515b2:train:0/sampler_weights/tinker_lora_gpt-oss-20b_r16_base_t05_p07_m100-gptoss20b_base_convert-final",
+      "final_training_checkpoint_path": null,
+      "training_run_id": "f63e46e3-6610-5486-a14e-67350e7515b2:train:0",
+      "rank": 8,
+      "seed": null,
+      "train_mlp": null,
+      "train_attn": null,
+      "train_unembed": null,
+      "learning_rate": null,
+      "weight_decay": null,
+      "grad_clip_norm": null,
+      "epochs": 0.0,
+      "epochs_completed": 0.0,
+      "batch_size": null,
+      "balanced": null,
+      "train_time_sec": null,
+      "class_counts": {
+        "Clear Reply": 1052,
+        "Clear Non-Reply": 356,
+        "Ambivalent": 2040
+      },
+      "removed_test_overlap_count": 0,
+      "saved_state_path": null,
+      "saved_epoch_paths": []
+    }
+  }
+]

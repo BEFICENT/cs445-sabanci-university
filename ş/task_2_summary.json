@@ -1,0 +1,49 @@
+[
+  {
+    "task_index": 2,
+    "teammate": "Tinker-LoRA",
+    "run_name": "tinker_lora_qwen3-8b-base_r16_base_t05_p07_m100",
+    "model": "Qwen/Qwen3-8B-Base",
+    "notes": "LoRA via Tinker training_client (rank=16)",
+    "training_type": "LoRA",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 212,
+    "accuracy": 0.6883116883116883,
+    "records_path": "tinker_runs_finetuned\\tinker_lora_qwen3-8b-base_r16_base_t05_p07_m100.task2.jsonl",
+    "runtime_sec": 369.58245301246643,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\\n\\n"
+      ]
+    },
+    "training_params": {
+      "rank": 16,
+      "seed": 42,
+      "train_mlp": true,
+      "train_attn": true,
+      "train_unembed": true,
+      "learning_rate": 0.0001,
+      "weight_decay": 0.0,
+      "grad_clip_norm": 1.0,
+      "epochs": 2.0,
+      "batch_size": 8,
+      "balanced": true,
+      "train_time_sec": 4693.843770980835,
+      "class_counts": {
+        "Clear Reply": 1052,
+        "Clear Non-Reply": 356,
+        "Ambivalent": 2040
+      },
+      "removed_test_overlap_count": 0,
+      "saved_state_path": null,
+      "saved_epoch_paths": []
+    }
+  }
+]

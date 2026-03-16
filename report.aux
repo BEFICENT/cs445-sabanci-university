@@ -1,0 +1,136 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{thomas2024ineversaidthat}
+\citation{thomas2024ineversaidthat}
+\citation{thinkingmachines_tinker}
+\citation{thomas2024ineversaidthat}
+\citation{lee2023localtemperature}
+\citation{xie2024adaptivetemperature}
+\citation{dettmers2022llmint8}
+\citation{liu2023llmfp4}
+\citation{hu2021lora}
+\citation{thomas2024ineversaidthat}
+\citation{thinkingmachines_tinker}
+\@LN@col{1}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{1}{section.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {II}Related Work}{1}{section.2}\protected@file@percent }
+\@LN@col{2}
+\@writefile{toc}{\contentsline {section}{\numberline {III}Methodology}{1}{section.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-A}}Dataset}{1}{subsection.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-B}}Models and inference configurations}{1}{subsection.3.2}\protected@file@percent }
+\citation{hu2021lora}
+\citation{thomas2024ineversaidthat}
+\@LN@col{1}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-C}}Prompting: base vs.\ reasoned vs.\ few-shot}{2}{subsection.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-D}}Prompting and label extraction}{2}{subsection.3.4}\protected@file@percent }
+\@LN@col{2}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-E}}LoRA fine-tuning}{2}{subsection.3.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-F}}Evaluation metrics}{2}{subsection.3.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {IV}Results}{2}{section.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-A}}Baselines and overall trends}{2}{subsection.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-B}}Top configurations and macro-F1 ranking}{2}{subsection.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-C}}Cost--quality trade-off}{2}{subsection.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-D}}Top configurations (accuracy vs macro metrics)}{2}{subsection.4.4}\protected@file@percent }
+\@LN@col{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Top configurations ranked by macro-F1 (higher is better).}}{3}{figure.1}\protected@file@percent }
+\newlabel{fig:top_runs_macro_f1_main}{{1}{3}{Top configurations ranked by macro-F1 (higher is better)}{figure.1}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Pareto frontier: macro-F1 vs.\ estimated cost per 1k examples.}}{3}{figure.2}\protected@file@percent }
+\newlabel{fig:pareto_cost_main}{{2}{3}{Pareto frontier: macro-F1 vs.\ estimated cost per 1k examples}{figure.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-E}}Metric interactions (why accuracy is not enough)}{3}{subsection.4.5}\protected@file@percent }
+\@LN@col{2}
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Representative configurations on the QEvasion test split (all metrics in \%). Macro recall is reported as balanced accuracy.}}{3}{table.1}\protected@file@percent }
+\newlabel{tab:top_configs}{{I}{3}{Representative configurations on the QEvasion test split (all metrics in \%). Macro recall is reported as balanced accuracy}{table.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-F}}Effect of LoRA fine-tuning}{3}{subsection.4.6}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Paired comparison of Non-LoRA vs.\ LoRA (best run per bucket, zero-shot) across metrics.}}{3}{figure.3}\protected@file@percent }
+\newlabel{fig:lora_paired}{{3}{3}{Paired comparison of Non-LoRA vs.\ LoRA (best run per bucket, zero-shot) across metrics}{figure.3}{}}
+\@LN@col{1}
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Effect of LoRA fine-tuning on representative base models (all metrics in \%).}}{4}{table.2}\protected@file@percent }
+\newlabel{tab:lora_gain}{{II}{4}{Effect of LoRA fine-tuning on representative base models (all metrics in \%)}{table.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-G}}Prompt style and model ``kind''}{4}{subsection.4.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-H}}Effect of prompting (zero-shot vs few-shot)}{4}{subsection.4.8}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-I}}Error analysis}{4}{subsection.4.9}\protected@file@percent }
+\@LN@col{2}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Paired comparison of matched zero-shot vs.\ few-shot prompting (Non-LoRA only) across metrics.}}{4}{figure.4}\protected@file@percent }
+\newlabel{fig:zs_fs_paired}{{4}{4}{Paired comparison of matched zero-shot vs.\ few-shot prompting (Non-LoRA only) across metrics}{figure.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-J}}Precision--recall curves (requirement note)}{4}{subsection.4.10}\protected@file@percent }
+\@LN@col{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Confusion matrix for the best run (GPT-OSS-20B LoRA, base prompt, $t{=}0.5$, $p{=}0.7$, max tokens $100$).}}{5}{figure.5}\protected@file@percent }
+\newlabel{fig:confusion_best}{{5}{5}{Confusion matrix for the best run (GPT-OSS-20B LoRA, base prompt, $t{=}0.5$, $p{=}0.7$, max tokens $100$)}{figure.5}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces Per-class metrics for the best run (0\% \texttt  {Unknown}).}}{5}{table.3}\protected@file@percent }
+\newlabel{tab:per_class_best}{{III}{5}{Per-class metrics for the best run (0\% \texttt {Unknown})}{table.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-K}}Summary}{5}{subsection.4.11}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {V}Discussion}{5}{section.5}\protected@file@percent }
+\@LN@col{2}
+\@LN@col{1}
+\@writefile{toc}{\contentsline {section}{\numberline {VI}Conclusion}{6}{section.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VII}Individual Contributions}{6}{section.7}\protected@file@percent }
+\@LN@col{2}
+\@writefile{toc}{\contentsline {section}{Appendix\nobreakspace  A: Supplementary Plots}{6}{section*.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Macro-F1 versus \texttt  {Unknown} rate across all inference configurations. \newline  \textbf  {Explanation:} The most competitive runs cluster near the top-left (high macro-F1, near-zero \texttt  {Unknown}), showing that strong performance typically requires consistent, parseable outputs. As \texttt  {Unknown} increases, macro-F1 rarely remains high, suggesting that output validity is a practical bottleneck rather than a minor formatting detail. This trend is consistent with the strict label extraction setup, where malformed outputs cannot be credited as correct predictions and instead reduce both reliability and effective accuracy. Practically, this motivates prioritizing configurations that jointly optimize macro-F1 and validity rather than trading validity for marginal gains under permissive decoding.}}{6}{figure.6}\protected@file@percent }
+\newlabel{fig:app_f1_unknown}{{6}{6}{Macro-F1 versus \texttt {Unknown} rate across all inference configurations. \newline \textbf {Explanation:} The most competitive runs cluster near the top-left (high macro-F1, near-zero \texttt {Unknown}), showing that strong performance typically requires consistent, parseable outputs. As \texttt {Unknown} increases, macro-F1 rarely remains high, suggesting that output validity is a practical bottleneck rather than a minor formatting detail. This trend is consistent with the strict label extraction setup, where malformed outputs cannot be credited as correct predictions and instead reduce both reliability and effective accuracy. Practically, this motivates prioritizing configurations that jointly optimize macro-F1 and validity rather than trading validity for marginal gains under permissive decoding}{figure.6}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Macro precision versus \texttt  {Unknown} rate across all inference configurations. \newline  \textbf  {Explanation:} Macro precision is informative about purity of predicted labels, but it can be misleading if interpreted without \texttt  {Unknown}: abstaining (producing \texttt  {Unknown}) reduces the number of predicted labels and can keep per-label precision relatively stable even when the system is operationally unusable. This is why our selection prioritizes macro-F1 and explicitly enforces low \texttt  {Unknown}.}}{6}{figure.7}\protected@file@percent }
+\newlabel{fig:app_macro_prec_unknown}{{7}{6}{Macro precision versus \texttt {Unknown} rate across all inference configurations. \newline \textbf {Explanation:} Macro precision is informative about purity of predicted labels, but it can be misleading if interpreted without \texttt {Unknown}: abstaining (producing \texttt {Unknown}) reduces the number of predicted labels and can keep per-label precision relatively stable even when the system is operationally unusable. This is why our selection prioritizes macro-F1 and explicitly enforces low \texttt {Unknown}}{figure.7}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Effect of decoding temperature on evaluation metrics. \newline  \textbf  {Explanation:} Across all runs, the fitted linear trends are close to flat (small Pearson $r$), suggesting no strong global linear relationship between temperature and the metrics. However, model-specific sensitivity can still be large: for some models, higher temperature increases output variance and \texttt  {Unknown}, while others remain stable. This supports selecting decoding settings per model rather than relying on a one-size-fits-all rule.}}{7}{figure.8}\protected@file@percent }
+\newlabel{fig:app_temp}{{8}{7}{Effect of decoding temperature on evaluation metrics. \newline \textbf {Explanation:} Across all runs, the fitted linear trends are close to flat (small Pearson $r$), suggesting no strong global linear relationship between temperature and the metrics. However, model-specific sensitivity can still be large: for some models, higher temperature increases output variance and \texttt {Unknown}, while others remain stable. This supports selecting decoding settings per model rather than relying on a one-size-fits-all rule}{figure.8}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces Effect of top-$p$ on evaluation metrics. \newline  \textbf  {Explanation:} Similar to temperature, we do not observe a strong global linear trend in our run bank. This implies that improvements come mainly from model choice, prompt style, and adaptation (LoRA), while decoding settings act as a stability and compliance control knob rather than a direct predictor of performance.}}{7}{figure.9}\protected@file@percent }
+\newlabel{fig:app_top_p}{{9}{7}{Effect of top-$p$ on evaluation metrics. \newline \textbf {Explanation:} Similar to temperature, we do not observe a strong global linear trend in our run bank. This implies that improvements come mainly from model choice, prompt style, and adaptation (LoRA), while decoding settings act as a stability and compliance control knob rather than a direct predictor of performance}{figure.9}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {10}{\ignorespaces Top configurations ranked by accuracy. \newline  \textbf  {Explanation:} Several runs appear strong under accuracy even when macro-F1 is not competitive, which is expected under an Ambivalent-heavy test split. This confirms that accuracy can hide weak minority-class behavior and is not sufficient on its own for comparing systems here. In particular, configurations that over-predict the majority class can score well on accuracy while failing to recover \emph  {Clear Reply} and \emph  {Clear Non-Reply} consistently. Therefore, we treat accuracy as a secondary indicator and rely on macro-F1 and balanced accuracy to evaluate robustness under class imbalance.}}{7}{figure.10}\protected@file@percent }
+\newlabel{fig:app_accuracy}{{10}{7}{Top configurations ranked by accuracy. \newline \textbf {Explanation:} Several runs appear strong under accuracy even when macro-F1 is not competitive, which is expected under an Ambivalent-heavy test split. This confirms that accuracy can hide weak minority-class behavior and is not sufficient on its own for comparing systems here. In particular, configurations that over-predict the majority class can score well on accuracy while failing to recover \emph {Clear Reply} and \emph {Clear Non-Reply} consistently. Therefore, we treat accuracy as a secondary indicator and rely on macro-F1 and balanced accuracy to evaluate robustness under class imbalance}{figure.10}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {11}{\ignorespaces Top configurations ranked by macro precision. \newline  \textbf  {Explanation:} Macro precision ranks systems differently than macro-F1 because it emphasizes purity of predicted labels rather than coverage. This is useful for diagnosing whether a model tends to over-predict a class, but should be interpreted together with macro recall (balanced accuracy) and \texttt  {Unknown} to avoid preferring abstaining or low-coverage behaviors.}}{7}{figure.11}\protected@file@percent }
+\newlabel{fig:app_top_prec}{{11}{7}{Top configurations ranked by macro precision. \newline \textbf {Explanation:} Macro precision ranks systems differently than macro-F1 because it emphasizes purity of predicted labels rather than coverage. This is useful for diagnosing whether a model tends to over-predict a class, but should be interpreted together with macro recall (balanced accuracy) and \texttt {Unknown} to avoid preferring abstaining or low-coverage behaviors}{figure.11}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {12}{\ignorespaces Top configurations ranked by balanced accuracy (macro recall). \newline  \textbf  {Explanation:} Compared to plain accuracy, the ranking shifts toward models that recover all classes more evenly. Strong balanced accuracy tends to align better with macro-F1 leaders, indicating more consistent minority-class recall under class imbalance. This metric penalizes majority-class shortcuts and highlights configurations that maintain recall on both clear labels while still handling Ambivalent effectively. As a result, balanced accuracy serves as a useful cross-check that our top macro-F1 configurations are not achieved through skewed predictions.}}{8}{figure.12}\protected@file@percent }
+\newlabel{fig:app_balanced_accuracy}{{12}{8}{Top configurations ranked by balanced accuracy (macro recall). \newline \textbf {Explanation:} Compared to plain accuracy, the ranking shifts toward models that recover all classes more evenly. Strong balanced accuracy tends to align better with macro-F1 leaders, indicating more consistent minority-class recall under class imbalance. This metric penalizes majority-class shortcuts and highlights configurations that maintain recall on both clear labels while still handling Ambivalent effectively. As a result, balanced accuracy serves as a useful cross-check that our top macro-F1 configurations are not achieved through skewed predictions}{figure.12}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {13}{\ignorespaces Macro-F1 versus blunt accuracy. \newline  \textbf  {Explanation:} Accuracy can be high due to majority-class matching, while macro-F1 remains low if minority classes are ignored. Strong runs separate from the pack by improving minority-class precision/recall without increasing \texttt  {Unknown}.}}{8}{figure.13}\protected@file@percent }
+\newlabel{fig:app_f1_blunt}{{13}{8}{Macro-F1 versus blunt accuracy. \newline \textbf {Explanation:} Accuracy can be high due to majority-class matching, while macro-F1 remains low if minority classes are ignored. Strong runs separate from the pack by improving minority-class precision/recall without increasing \texttt {Unknown}}{figure.13}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {14}{\ignorespaces Macro precision versus blunt accuracy. \newline  \textbf  {Explanation:} Macro precision helps diagnose whether correct predictions are concentrated in one class. Unlike macro-F1, it does not penalize low recall directly, so it is best interpreted alongside balanced accuracy (macro recall).}}{8}{figure.14}\protected@file@percent }
+\newlabel{fig:app_prec_blunt}{{14}{8}{Macro precision versus blunt accuracy. \newline \textbf {Explanation:} Macro precision helps diagnose whether correct predictions are concentrated in one class. Unlike macro-F1, it does not penalize low recall directly, so it is best interpreted alongside balanced accuracy (macro recall)}{figure.14}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {15}{\ignorespaces Balanced accuracy (macro recall) versus blunt accuracy. \newline  \textbf  {Explanation:} The weak relationship reflects class imbalance: two runs with similar accuracy can have very different minority-class recall. This is why we treat balanced accuracy and macro-F1 as first-class metrics.}}{8}{figure.15}\protected@file@percent }
+\newlabel{fig:app_balanced_vs_blunt}{{15}{8}{Balanced accuracy (macro recall) versus blunt accuracy. \newline \textbf {Explanation:} The weak relationship reflects class imbalance: two runs with similar accuracy can have very different minority-class recall. This is why we treat balanced accuracy and macro-F1 as first-class metrics}{figure.15}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {16}{\ignorespaces Blunt accuracy versus estimated cost per 1k examples.}}{8}{figure.16}\protected@file@percent }
+\newlabel{fig:app_acc_cost}{{16}{8}{Blunt accuracy versus estimated cost per 1k examples}{figure.16}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {17}{\ignorespaces Macro precision versus estimated cost per 1k examples.}}{9}{figure.17}\protected@file@percent }
+\newlabel{fig:app_prec_cost}{{17}{9}{Macro precision versus estimated cost per 1k examples}{figure.17}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {18}{\ignorespaces Pareto frontier: macro precision versus estimated cost per 1k examples.}}{9}{figure.18}\protected@file@percent }
+\newlabel{fig:app_pareto_prec_cost}{{18}{9}{Pareto frontier: macro precision versus estimated cost per 1k examples}{figure.18}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {19}{\ignorespaces Paired comparison of Non-LoRA vs LoRA (best run per bucket, zero-shot) across metrics.}}{9}{figure.19}\protected@file@percent }
+\newlabel{fig:app_paired_lora}{{19}{9}{Paired comparison of Non-LoRA vs LoRA (best run per bucket, zero-shot) across metrics}{figure.19}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {20}{\ignorespaces Paired comparison of matched zero-shot vs few-shot runs (Non-LoRA only).}}{10}{figure.20}\protected@file@percent }
+\newlabel{fig:app_paired_fs}{{20}{10}{Paired comparison of matched zero-shot vs few-shot runs (Non-LoRA only)}{figure.20}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {21}{\ignorespaces Metrics by model ``kind'' (training\_type) across all runs.}}{10}{figure.21}\protected@file@percent }
+\newlabel{fig:app_metrics_training_type}{{21}{10}{Metrics by model ``kind'' (training\_type) across all runs}{figure.21}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {22}{\ignorespaces Metrics by prompt style (base vs reasoned) across all runs.}}{11}{figure.22}\protected@file@percent }
+\newlabel{fig:app_metrics_prompt_style}{{22}{11}{Metrics by prompt style (base vs reasoned) across all runs}{figure.22}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {23}{\ignorespaces Within LoRA runs: metrics by prompt style (base vs reasoned).}}{11}{figure.23}\protected@file@percent }
+\newlabel{fig:app_lora_prompt_style}{{23}{11}{Within LoRA runs: metrics by prompt style (base vs reasoned)}{figure.23}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {24}{\ignorespaces Matched zero-shot vs few-shot comparisons per metric (same model, prompt style, and decoding config).}}{12}{figure.24}\protected@file@percent }
+\newlabel{fig:app_metrics_few_shot}{{24}{12}{Matched zero-shot vs few-shot comparisons per metric (same model, prompt style, and decoding config)}{figure.24}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {25}{\ignorespaces Error profile across runs: polar miss rate vs slight miss rate (marker size indicates \texttt  {Unknown} rate).}}{12}{figure.25}\protected@file@percent }
+\newlabel{fig:app_error_profile}{{25}{12}{Error profile across runs: polar miss rate vs slight miss rate (marker size indicates \texttt {Unknown} rate)}{figure.25}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {26}{\ignorespaces Best run per (model, training type): error composition.}}{12}{figure.26}\protected@file@percent }
+\newlabel{fig:app_error_composition}{{26}{12}{Best run per (model, training type): error composition}{figure.26}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {27}{\ignorespaces Macro-F1 heatmap for Llama-3.2-1B (base prompt, max tokens 100). \newline  \textbf  {Explanation:} Performance is highly sensitive to decoding parameters: only a small region of temperature/top-$p$ yields competitive macro-F1. This suggests limited robustness in smaller untuned models and explains why inference settings can dominate outcomes at this scale. Outside the narrow high-performing region, macro-F1 drops sharply, indicating that small models are more vulnerable to sampling-induced instability and format drift under stricter label extraction. This sensitivity motivates either conservative decoding choices or targeted adaptation when relying on compact models.}}{12}{figure.27}\protected@file@percent }
+\newlabel{fig:app_heatmap_1b}{{27}{12}{Macro-F1 heatmap for Llama-3.2-1B (base prompt, max tokens 100). \newline \textbf {Explanation:} Performance is highly sensitive to decoding parameters: only a small region of temperature/top-$p$ yields competitive macro-F1. This suggests limited robustness in smaller untuned models and explains why inference settings can dominate outcomes at this scale. Outside the narrow high-performing region, macro-F1 drops sharply, indicating that small models are more vulnerable to sampling-induced instability and format drift under stricter label extraction. This sensitivity motivates either conservative decoding choices or targeted adaptation when relying on compact models}{figure.27}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {28}{\ignorespaces Macro-F1 heatmap for Llama-3.2-3B (base prompt, max tokens 100). \newline  \textbf  {Explanation:} The 3B model shows a broader plateau of stable macro-F1 values compared to 1B, indicating improved robustness to decoding choices. This supports the intuition that increased capacity reduces sensitivity to temperature/top-$p$ within the tested range. Even so, the heatmap still shows degradation at suboptimal settings, suggesting that decoding remains a meaningful control knob and that stability is not guaranteed without careful configuration selection.}}{13}{figure.28}\protected@file@percent }
+\newlabel{fig:app_heatmap_3b}{{28}{13}{Macro-F1 heatmap for Llama-3.2-3B (base prompt, max tokens 100). \newline \textbf {Explanation:} The 3B model shows a broader plateau of stable macro-F1 values compared to 1B, indicating improved robustness to decoding choices. This supports the intuition that increased capacity reduces sensitivity to temperature/top-$p$ within the tested range. Even so, the heatmap still shows degradation at suboptimal settings, suggesting that decoding remains a meaningful control knob and that stability is not guaranteed without careful configuration selection}{figure.28}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {29}{\ignorespaces Macro-F1 heatmap for Llama-3.3-70B Instruct (instruction prompt). \newline  \textbf  {Explanation:} Even at 70B, macro-F1 changes with temperature/top-$p$; suboptimal settings still hurt performance. This highlights that scale alone does not eliminate inference-time sensitivity, especially when strict output formatting is required. The heatmap indicates that careful decoding selection remains necessary to avoid avoidable quality loss, reinforcing our broader finding that inference configuration is a practical lever alongside model choice and fine-tuning.}}{13}{figure.29}\protected@file@percent }
+\newlabel{fig:app_heatmap_70b}{{29}{13}{Macro-F1 heatmap for Llama-3.3-70B Instruct (instruction prompt). \newline \textbf {Explanation:} Even at 70B, macro-F1 changes with temperature/top-$p$; suboptimal settings still hurt performance. This highlights that scale alone does not eliminate inference-time sensitivity, especially when strict output formatting is required. The heatmap indicates that careful decoding selection remains necessary to avoid avoidable quality loss, reinforcing our broader finding that inference configuration is a practical lever alongside model choice and fine-tuning}{figure.29}{}}
+\@LN@col{2}
+\bibcite{thomas2024ineversaidthat}{1}
+\bibcite{dettmers2022llmint8}{2}
+\bibcite{liu2023llmfp4}{3}
+\bibcite{lee2023localtemperature}{4}
+\bibcite{xie2024adaptivetemperature}{5}
+\bibcite{hu2021lora}{6}
+\@LN@col{1}
+\@writefile{toc}{\contentsline {section}{Appendix\nobreakspace  B: Prompt Templates}{14}{section*.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {B-A}}Base (zero-shot)}{14}{subsection.Appendix.B.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {B-B}}Reasoned (zero-shot)}{14}{subsection.Appendix.B.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {B-C}}Few-shot (one example per class)}{14}{subsection.Appendix.B.3}\protected@file@percent }
+\@LN@col{2}
+\@writefile{toc}{\contentsline {section}{References}{14}{section*.3}\protected@file@percent }
+\bibcite{thinkingmachines_tinker}{7}
+\@LN@col{1}
+\@LN@col{2}
+\gdef \@abspage@last{15}

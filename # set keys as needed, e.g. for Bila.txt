@@ -1,0 +1,25 @@
+# set keys as needed, e.g. for Bilal:
+$env:TINKER_API_KEY_BILAL = Get-Content api.txt -First 1
+$env:TINKER_API_KEY_NIHAT = Get-Content api.txt -First 1
+$env:TINKER_API_KEY_KEMAL = Get-Content api.txt -First 1
+$env:TINKER_API_KEY_EFE = Get-Content api.txt -First 1
+$env:TINKER_API_KEY_TUNA = Get-Content api.txt -First 1
+
+
+# Task 0 (Llama family)
+python inspect_formats.py --task 0 --max-tokens 2560
+
+# Task 1 (GPT-OSS)
+python inspect_formats.py --task 1 --max-tokens 2560
+
+# Task 2 (Qwen3)
+python inspect_formats.py --task 2 --max-tokens 2560
+
+# Task 3 (DeepSeek/Qwen32B)
+python inspect_formats.py --task 3 --max-tokens 2560
+
+# Task 4 (Qwen-VL/Kimi)
+python inspect_formats.py --task 4 --max-tokens 2560
+
+
+python task_runner.py --task 0 --split test --limit 100

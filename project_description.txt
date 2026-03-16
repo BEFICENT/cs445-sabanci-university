@@ -1,0 +1,57 @@
+CS445 Project Milestone Submission
+Group: 31
+Chosen Task: 6
+Group Members & SU id:
+Bilal Mehmet Gebenoğlu 31965
+Nihat Ömer Karaca 30626
+Kemal Erbakırcı 29030
+Tuna Solakoğlu 32121
+Efe Sözer 31012
+
+1. Introduction
+
+For our project, we selected Task 6, focusing on Subtask 1. The core objective is to develop a model that classifies a president's response to a given question and speech as a 'clear reply,' 'non-clear reply,' or 'ambiguous' reply.
+
+To understand the foundational work, we analyzed the essential paper, which details the authors' methodology. They created a dataset by collecting question-answer pairs from political interviews, which were then annotated by three human experts and ChatGPT (gpt-3.5-turbo).
+
+Baselines were established by comparing the performance of various models, including:
+Encoder Models: DeBERTa, RoBERTa, and XLNet.
+Large Language Models (LLMs): Llama2 (7B, 13B, 70B), Falcon (7B, 40B), and ChatGPT (gpt-3.5-turbo).
+The authors tested two classification approaches: directly using the three clarity labels and a two-step strategy. The two-step method first classified responses into nine fine-grained evasion sub-categories before mapping them to the three main clarity labels. This work provided insights into model performance based on question complexity and context. 
+
+This overview of the dataset construction, annotation pipeline, and baseline methodology follows the description provided in the “I Never Said That” dataset and taxonomy paper.
+
+
+
+
+
+2. Data Analysis
+
+The dataset was provided by the task organizers, and we will focus entirely on this original dataset throughout the project. It consists of 3,448 training samples and 308 test samples, each containing a question posed to a U.S. president and the corresponding interview answer. Every entry includes fields such as the question, the fuller interview question and answer, the president’s name, the date, the source URL, and several helper indicators (e.g., whether the question was affirmative or contained multiple parts). The distribution is imbalanced, with Ambivalent being the most common label.
+On average, questions contain 14-15 tokens, while interview answers are much longer, averaging 290-330 tokens. These length differences also vary across labels, with Ambivalent responses generally being the longest. Below are several figures from our exploratory data analysis illustrating these patterns.
+
+
+
+
+
+
+3. Proposed Approach
+We will explore a wide range of inference configurations across several LLMs such as Qwen and LLaMA. Prior work has shown that different model variants (e.g., default, instruct, reasoning-focused versions) can lead to substantial differences in downstream task performance and reasoning quality, even when the underlying model architecture is similar, and calibration studies show that RLHF-style fine-tuning can substantially degrade a model’s confidence calibration even when the underlying architecture is fixed, indicating that tuning choices can significantly shift confidence reliability (Xie et al., 2024).
+For each model, we will evaluate multiple publicly released variants-including default, instruct, and thinking-to understand how architectural tuning and behavioral alignment influence classification performance on political question–answer pairs.
+In addition to model variants, we will test multiple quantization levels (e.g., 4-bit, 8-bit), since quantization has been shown to alter LLM stability, reasoning accuracy, and semantic consistency. FP4 quantization in particular introduces measurable degradation in LLaMA models under aggressive precision reduction (Liu et al., 2023), while 8-bit quantization affects inference behavior in more subtle but still meaningful ways (Dettmers et al., 2022). We will also explore K/V cache quantization, which influences context retention and attention reliability under reduced-precision inference.
+We will also evaluate how different system prompts change LLM behavior, as prompt formulation has been shown to significantly impact reasoning pathways, generalization behavior, and task performance across multiple NLP benchmarks, and calibration depends strongly on both instruction format and decoding temperature (Xie et al., 2024).
+Finally, we will test a range of decoding parameters, especially temperature and top-p. Prior research has shown that sampling parameters directly affect output stability, correctness, and factual consistency, and stochastic decoding methods such as top-p introduce additional variability and risk of incoherent generations, while deterministic alternatives like local temperature beam search have been proposed specifically to reduce repetition without sacrificing coherence (Lee et al., 2023). By systematically varying decoding randomness, we can observe how sensitive our classification task is to changes in inference-time stochasticity.
+Together, these experiments will provide a comprehensive view of how inference-time factors-model variant, quantization level, K/V cache precision, system prompts, and decoding settings-collectively shape downstream classification robustness.
+
+4. Next Steps
+We will systematically evaluate every inference configuration across the models we selected. For each LLM (such as Qwen and the LLaMA variants), we will test the full set of combinations, including model versions, quantization levels, KV-cache settings, system prompts, and decoding parameters. Running all combinations allows us to directly compare evaluation metrics-such as accuracy, macro-F1, and confusion matrices-under controlled and consistent conditions.
+
+To handle this workload efficiently, we will divide responsibilities across the team:
+Group A (Bilal, Nihat Ömer): Will work on the Qwen models, running all combinations of model variants (default, instruct, thinking), quantization levels (4-bit, 8-bit), KV-cache settings, and decoding parameters.
+
+
+Group B (Tuna, Efe, Kemal): Will perform the same experimental grid for the selected LLaMA models and ensure coverage across all inference factors.
+
+
+Finally, as a whole group, by balancing it we will prepare prompt templates, manage output collection, compute accuracy and macro-F1 metrics, and generate comparison tables and plots.
+Each group will follow the same evaluation structure to ensure comparability. After experiments are completed, we will consolidate the results and analyze which inference settings and model variations have the strongest impact on classification robustness. This will also guide how we structure our final report and presentation.

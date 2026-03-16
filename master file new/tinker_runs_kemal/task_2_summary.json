@@ -1,0 +1,1502 @@
+[
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_4b_instruct_base_t00_p10_m100",
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "notes": "Compact instruct (dense)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 114,
+    "accuracy": 0.37012987012987014,
+    "records_path": "tinker_runs/kemal_qwen3_4b_instruct_base_t00_p10_m100.task2.jsonl",
+    "runtime_sec": 226.04799675941467,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_4b_instruct_base_t00_p09_m100",
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "notes": "Compact instruct (dense)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 112,
+    "accuracy": 0.36363636363636365,
+    "records_path": "tinker_runs/kemal_qwen3_4b_instruct_base_t00_p09_m100.task2.jsonl",
+    "runtime_sec": 225.01151609420776,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_4b_instruct_base_t00_p07_m100",
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "notes": "Compact instruct (dense)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 115,
+    "accuracy": 0.37337662337662336,
+    "records_path": "tinker_runs/kemal_qwen3_4b_instruct_base_t00_p07_m100.task2.jsonl",
+    "runtime_sec": 226.43518376350403,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_4b_instruct_base_t05_p10_m100",
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "notes": "Compact instruct (dense)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 110,
+    "accuracy": 0.35714285714285715,
+    "records_path": "tinker_runs/kemal_qwen3_4b_instruct_base_t05_p10_m100.task2.jsonl",
+    "runtime_sec": 222.23071193695068,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_4b_instruct_base_t05_p09_m100",
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "notes": "Compact instruct (dense)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 112,
+    "accuracy": 0.36363636363636365,
+    "records_path": "tinker_runs/kemal_qwen3_4b_instruct_base_t05_p09_m100.task2.jsonl",
+    "runtime_sec": 224.3115861415863,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_4b_instruct_base_t05_p07_m100",
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "notes": "Compact instruct (dense)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 112,
+    "accuracy": 0.36363636363636365,
+    "records_path": "tinker_runs/kemal_qwen3_4b_instruct_base_t05_p07_m100.task2.jsonl",
+    "runtime_sec": 229.91189575195312,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_4b_instruct_base_t08_p10_m100",
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "notes": "Compact instruct (dense)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 110,
+    "accuracy": 0.35714285714285715,
+    "records_path": "tinker_runs/kemal_qwen3_4b_instruct_base_t08_p10_m100.task2.jsonl",
+    "runtime_sec": 236.42948508262634,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_4b_instruct_base_t08_p09_m100",
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "notes": "Compact instruct (dense)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 114,
+    "accuracy": 0.37012987012987014,
+    "records_path": "tinker_runs/kemal_qwen3_4b_instruct_base_t08_p09_m100.task2.jsonl",
+    "runtime_sec": 237.27632570266724,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_4b_instruct_base_t08_p07_m100",
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "notes": "Compact instruct (dense)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 109,
+    "accuracy": 0.3538961038961039,
+    "records_path": "tinker_runs/kemal_qwen3_4b_instruct_base_t08_p07_m100.task2.jsonl",
+    "runtime_sec": 247.05641889572144,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_4b_instruct_base_t12_p10_m100",
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "notes": "Compact instruct (dense)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 110,
+    "accuracy": 0.35714285714285715,
+    "records_path": "tinker_runs/kemal_qwen3_4b_instruct_base_t12_p10_m100.task2.jsonl",
+    "runtime_sec": 246.11456489562988,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_4b_instruct_base_t12_p09_m100",
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "notes": "Compact instruct (dense)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 108,
+    "accuracy": 0.35064935064935066,
+    "records_path": "tinker_runs/kemal_qwen3_4b_instruct_base_t12_p09_m100.task2.jsonl",
+    "runtime_sec": 249.09494185447693,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_4b_instruct_base_t12_p07_m100",
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "notes": "Compact instruct (dense)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 111,
+    "accuracy": 0.36038961038961037,
+    "records_path": "tinker_runs/kemal_qwen3_4b_instruct_base_t12_p07_m100.task2.jsonl",
+    "runtime_sec": 232.0390260219574,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_8b_base_base_t00_p10_m100",
+    "model": "Qwen/Qwen3-8B-Base",
+    "notes": "Small base (dense)",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 148,
+    "accuracy": 0.4805194805194805,
+    "records_path": "tinker_runs/kemal_qwen3_8b_base_base_t00_p10_m100.task2.jsonl",
+    "runtime_sec": 214.2195529937744,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_8b_base_base_t00_p09_m100",
+    "model": "Qwen/Qwen3-8B-Base",
+    "notes": "Small base (dense)",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 159,
+    "accuracy": 0.5162337662337663,
+    "records_path": "tinker_runs/kemal_qwen3_8b_base_base_t00_p09_m100.task2.jsonl",
+    "runtime_sec": 209.85272002220154,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_8b_base_base_t00_p07_m100",
+    "model": "Qwen/Qwen3-8B-Base",
+    "notes": "Small base (dense)",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 148,
+    "accuracy": 0.4805194805194805,
+    "records_path": "tinker_runs/kemal_qwen3_8b_base_base_t00_p07_m100.task2.jsonl",
+    "runtime_sec": 213.78054690361023,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_8b_base_base_t05_p10_m100",
+    "model": "Qwen/Qwen3-8B-Base",
+    "notes": "Small base (dense)",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 160,
+    "accuracy": 0.5194805194805194,
+    "records_path": "tinker_runs/kemal_qwen3_8b_base_base_t05_p10_m100.task2.jsonl",
+    "runtime_sec": 206.54073524475098,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_8b_base_base_t05_p09_m100",
+    "model": "Qwen/Qwen3-8B-Base",
+    "notes": "Small base (dense)",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 168,
+    "accuracy": 0.5454545454545454,
+    "records_path": "tinker_runs/kemal_qwen3_8b_base_base_t05_p09_m100.task2.jsonl",
+    "runtime_sec": 204.95777797698975,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_8b_base_base_t05_p07_m100",
+    "model": "Qwen/Qwen3-8B-Base",
+    "notes": "Small base (dense)",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 184,
+    "accuracy": 0.5974025974025974,
+    "records_path": "tinker_runs/kemal_qwen3_8b_base_base_t05_p07_m100.task2.jsonl",
+    "runtime_sec": 211.10247683525085,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_8b_base_base_t08_p10_m100",
+    "model": "Qwen/Qwen3-8B-Base",
+    "notes": "Small base (dense)",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 155,
+    "accuracy": 0.5032467532467533,
+    "records_path": "tinker_runs/kemal_qwen3_8b_base_base_t08_p10_m100.task2.jsonl",
+    "runtime_sec": 212.15612697601318,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_8b_base_base_t08_p09_m100",
+    "model": "Qwen/Qwen3-8B-Base",
+    "notes": "Small base (dense)",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 156,
+    "accuracy": 0.5064935064935064,
+    "records_path": "tinker_runs/kemal_qwen3_8b_base_base_t08_p09_m100.task2.jsonl",
+    "runtime_sec": 213.870995759964,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_8b_base_base_t08_p07_m100",
+    "model": "Qwen/Qwen3-8B-Base",
+    "notes": "Small base (dense)",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 163,
+    "accuracy": 0.5292207792207793,
+    "records_path": "tinker_runs/kemal_qwen3_8b_base_base_t08_p07_m100.task2.jsonl",
+    "runtime_sec": 209.00972819328308,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_8b_base_base_t12_p10_m100",
+    "model": "Qwen/Qwen3-8B-Base",
+    "notes": "Small base (dense)",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 141,
+    "accuracy": 0.4577922077922078,
+    "records_path": "tinker_runs/kemal_qwen3_8b_base_base_t12_p10_m100.task2.jsonl",
+    "runtime_sec": 213.48889183998108,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_8b_base_base_t12_p09_m100",
+    "model": "Qwen/Qwen3-8B-Base",
+    "notes": "Small base (dense)",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 149,
+    "accuracy": 0.4837662337662338,
+    "records_path": "tinker_runs/kemal_qwen3_8b_base_base_t12_p09_m100.task2.jsonl",
+    "runtime_sec": 212.62708592414856,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_8b_base_base_t12_p07_m100",
+    "model": "Qwen/Qwen3-8B-Base",
+    "notes": "Small base (dense)",
+    "training_type": "Base",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 148,
+    "accuracy": 0.4805194805194805,
+    "records_path": "tinker_runs/kemal_qwen3_8b_base_base_t12_p07_m100.task2.jsonl",
+    "runtime_sec": 203.43962025642395,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_instruct_base_t00_p10_m100",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "notes": "Medium instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 106,
+    "accuracy": 0.34415584415584416,
+    "records_path": "tinker_runs/kemal_qwen3_30b_instruct_base_t00_p10_m100.task2.jsonl",
+    "runtime_sec": 388.7907438278198,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_instruct_base_t00_p09_m100",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "notes": "Medium instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 108,
+    "accuracy": 0.35064935064935066,
+    "records_path": "tinker_runs/kemal_qwen3_30b_instruct_base_t00_p09_m100.task2.jsonl",
+    "runtime_sec": 381.67258286476135,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_instruct_base_t00_p07_m100",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "notes": "Medium instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 102,
+    "accuracy": 0.33116883116883117,
+    "records_path": "tinker_runs/kemal_qwen3_30b_instruct_base_t00_p07_m100.task2.jsonl",
+    "runtime_sec": 348.73474884033203,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_instruct_base_t05_p10_m100",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "notes": "Medium instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 102,
+    "accuracy": 0.33116883116883117,
+    "records_path": "tinker_runs/kemal_qwen3_30b_instruct_base_t05_p10_m100.task2.jsonl",
+    "runtime_sec": 365.6451737880707,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_instruct_base_t05_p09_m100",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "notes": "Medium instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 104,
+    "accuracy": 0.33766233766233766,
+    "records_path": "tinker_runs/kemal_qwen3_30b_instruct_base_t05_p09_m100.task2.jsonl",
+    "runtime_sec": 356.88802099227905,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_instruct_base_t05_p07_m100",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "notes": "Medium instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 103,
+    "accuracy": 0.3344155844155844,
+    "records_path": "tinker_runs/kemal_qwen3_30b_instruct_base_t05_p07_m100.task2.jsonl",
+    "runtime_sec": 368.4413261413574,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_instruct_base_t08_p10_m100",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "notes": "Medium instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 105,
+    "accuracy": 0.3409090909090909,
+    "records_path": "tinker_runs/kemal_qwen3_30b_instruct_base_t08_p10_m100.task2.jsonl",
+    "runtime_sec": 394.3518588542938,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_instruct_base_t08_p09_m100",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "notes": "Medium instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 105,
+    "accuracy": 0.3409090909090909,
+    "records_path": "tinker_runs/kemal_qwen3_30b_instruct_base_t08_p09_m100.task2.jsonl",
+    "runtime_sec": 382.388386964798,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_instruct_base_t08_p07_m100",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "notes": "Medium instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 103,
+    "accuracy": 0.3344155844155844,
+    "records_path": "tinker_runs/kemal_qwen3_30b_instruct_base_t08_p07_m100.task2.jsonl",
+    "runtime_sec": 368.5488860607147,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_instruct_base_t12_p10_m100",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "notes": "Medium instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 113,
+    "accuracy": 0.36688311688311687,
+    "records_path": "tinker_runs/kemal_qwen3_30b_instruct_base_t12_p10_m100.task2.jsonl",
+    "runtime_sec": 356.5349509716034,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_instruct_base_t12_p09_m100",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "notes": "Medium instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 109,
+    "accuracy": 0.3538961038961039,
+    "records_path": "tinker_runs/kemal_qwen3_30b_instruct_base_t12_p09_m100.task2.jsonl",
+    "runtime_sec": 358.76286482810974,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_instruct_base_t12_p07_m100",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "notes": "Medium instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 105,
+    "accuracy": 0.3409090909090909,
+    "records_path": "tinker_runs/kemal_qwen3_30b_instruct_base_t12_p07_m100.task2.jsonl",
+    "runtime_sec": 365.74913716316223,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_base_reasoned_t00_p10_m1000",
+    "model": "Qwen/Qwen3-30B-A3B-Base",
+    "notes": "Medium base (MoE) with thinking prompt",
+    "training_type": "Base",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 114,
+    "accuracy": 0.37012987012987014,
+    "records_path": "tinker_runs/kemal_qwen3_30b_base_reasoned_t00_p10_m1000.task2.jsonl",
+    "runtime_sec": 977.0468323230743,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_base_reasoned_t00_p09_m1000",
+    "model": "Qwen/Qwen3-30B-A3B-Base",
+    "notes": "Medium base (MoE) with thinking prompt",
+    "training_type": "Base",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 121,
+    "accuracy": 0.39285714285714285,
+    "records_path": "tinker_runs/kemal_qwen3_30b_base_reasoned_t00_p09_m1000.task2.jsonl",
+    "runtime_sec": 770.9393148422241,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_base_reasoned_t00_p07_m1000",
+    "model": "Qwen/Qwen3-30B-A3B-Base",
+    "notes": "Medium base (MoE) with thinking prompt",
+    "training_type": "Base",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 131,
+    "accuracy": 0.4253246753246753,
+    "records_path": "tinker_runs/kemal_qwen3_30b_base_reasoned_t00_p07_m1000.task2.jsonl",
+    "runtime_sec": 818.7280659675598,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_base_reasoned_t03_p10_m1000",
+    "model": "Qwen/Qwen3-30B-A3B-Base",
+    "notes": "Medium base (MoE) with thinking prompt",
+    "training_type": "Base",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 129,
+    "accuracy": 0.41883116883116883,
+    "records_path": "tinker_runs/kemal_qwen3_30b_base_reasoned_t03_p10_m1000.task2.jsonl",
+    "runtime_sec": 752.9657399654388,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_base_reasoned_t03_p09_m1000",
+    "model": "Qwen/Qwen3-30B-A3B-Base",
+    "notes": "Medium base (MoE) with thinking prompt",
+    "training_type": "Base",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 132,
+    "accuracy": 0.42857142857142855,
+    "records_path": "tinker_runs/kemal_qwen3_30b_base_reasoned_t03_p09_m1000.task2.jsonl",
+    "runtime_sec": 734.8962018489838,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_base_reasoned_t03_p07_m1000",
+    "model": "Qwen/Qwen3-30B-A3B-Base",
+    "notes": "Medium base (MoE) with thinking prompt",
+    "training_type": "Base",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 137,
+    "accuracy": 0.4448051948051948,
+    "records_path": "tinker_runs/kemal_qwen3_30b_base_reasoned_t03_p07_m1000.task2.jsonl",
+    "runtime_sec": 700.4766879081726,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_base_reasoned_t06_p10_m1000",
+    "model": "Qwen/Qwen3-30B-A3B-Base",
+    "notes": "Medium base (MoE) with thinking prompt",
+    "training_type": "Base",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 123,
+    "accuracy": 0.39935064935064934,
+    "records_path": "tinker_runs/kemal_qwen3_30b_base_reasoned_t06_p10_m1000.task2.jsonl",
+    "runtime_sec": 760.630707025528,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_base_reasoned_t06_p09_m1000",
+    "model": "Qwen/Qwen3-30B-A3B-Base",
+    "notes": "Medium base (MoE) with thinking prompt",
+    "training_type": "Base",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 134,
+    "accuracy": 0.43506493506493504,
+    "records_path": "tinker_runs/kemal_qwen3_30b_base_reasoned_t06_p09_m1000.task2.jsonl",
+    "runtime_sec": 734.8442010879517,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_base_reasoned_t06_p07_m1000",
+    "model": "Qwen/Qwen3-30B-A3B-Base",
+    "notes": "Medium base (MoE) with thinking prompt",
+    "training_type": "Base",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 135,
+    "accuracy": 0.4383116883116883,
+    "records_path": "tinker_runs/kemal_qwen3_30b_base_reasoned_t06_p07_m1000.task2.jsonl",
+    "runtime_sec": 790.0776929855347,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_base_reasoned_t10_p10_m1000",
+    "model": "Qwen/Qwen3-30B-A3B-Base",
+    "notes": "Medium base (MoE) with thinking prompt",
+    "training_type": "Base",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 112,
+    "accuracy": 0.36363636363636365,
+    "records_path": "tinker_runs/kemal_qwen3_30b_base_reasoned_t10_p10_m1000.task2.jsonl",
+    "runtime_sec": 962.5069780349731,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_base_reasoned_t10_p09_m1000",
+    "model": "Qwen/Qwen3-30B-A3B-Base",
+    "notes": "Medium base (MoE) with thinking prompt",
+    "training_type": "Base",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 137,
+    "accuracy": 0.4448051948051948,
+    "records_path": "tinker_runs/kemal_qwen3_30b_base_reasoned_t10_p09_m1000.task2.jsonl",
+    "runtime_sec": 820.1170811653137,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_30b_base_reasoned_t10_p07_m1000",
+    "model": "Qwen/Qwen3-30B-A3B-Base",
+    "notes": "Medium base (MoE) with thinking prompt",
+    "training_type": "Base",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 128,
+    "accuracy": 0.4155844155844156,
+    "records_path": "tinker_runs/kemal_qwen3_30b_base_reasoned_t10_p07_m1000.task2.jsonl",
+    "runtime_sec": 817.4166970252991,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_235b_instruct_base_t00_p10_m100",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "notes": "Large instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 114,
+    "accuracy": 0.37012987012987014,
+    "records_path": "tinker_runs/kemal_qwen3_235b_instruct_base_t00_p10_m100.task2.jsonl",
+    "runtime_sec": 433.4385709762573,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_235b_instruct_base_t00_p09_m100",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "notes": "Large instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 140,
+    "accuracy": 0.45454545454545453,
+    "records_path": "tinker_runs/kemal_qwen3_235b_instruct_base_t00_p09_m100.task2.jsonl",
+    "runtime_sec": 460.17852902412415,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_235b_instruct_base_t00_p07_m100",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "notes": "Large instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 118,
+    "accuracy": 0.38311688311688313,
+    "records_path": "tinker_runs/kemal_qwen3_235b_instruct_base_t00_p07_m100.task2.jsonl",
+    "runtime_sec": 483.1089971065521,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_235b_instruct_base_t05_p10_m100",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "notes": "Large instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 126,
+    "accuracy": 0.4090909090909091,
+    "records_path": "tinker_runs/kemal_qwen3_235b_instruct_base_t05_p10_m100.task2.jsonl",
+    "runtime_sec": 461.36951327323914,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_235b_instruct_base_t05_p09_m100",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "notes": "Large instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 126,
+    "accuracy": 0.4090909090909091,
+    "records_path": "tinker_runs/kemal_qwen3_235b_instruct_base_t05_p09_m100.task2.jsonl",
+    "runtime_sec": 458.88751316070557,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_235b_instruct_base_t05_p07_m100",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "notes": "Large instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 119,
+    "accuracy": 0.38636363636363635,
+    "records_path": "tinker_runs/kemal_qwen3_235b_instruct_base_t05_p07_m100.task2.jsonl",
+    "runtime_sec": 488.3556270599365,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_235b_instruct_base_t08_p10_m100",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "notes": "Large instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 122,
+    "accuracy": 0.3961038961038961,
+    "records_path": "tinker_runs/kemal_qwen3_235b_instruct_base_t08_p10_m100.task2.jsonl",
+    "runtime_sec": 498.25039625167847,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_235b_instruct_base_t08_p09_m100",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "notes": "Large instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 123,
+    "accuracy": 0.39935064935064934,
+    "records_path": "tinker_runs/kemal_qwen3_235b_instruct_base_t08_p09_m100.task2.jsonl",
+    "runtime_sec": 372.0945870876312,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_235b_instruct_base_t08_p07_m100",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "notes": "Large instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 122,
+    "accuracy": 0.3961038961038961,
+    "records_path": "tinker_runs/kemal_qwen3_235b_instruct_base_t08_p07_m100.task2.jsonl",
+    "runtime_sec": 493.9689338207245,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_235b_instruct_base_t12_p10_m100",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "notes": "Large instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 130,
+    "accuracy": 0.42207792207792205,
+    "records_path": "tinker_runs/kemal_qwen3_235b_instruct_base_t12_p10_m100.task2.jsonl",
+    "runtime_sec": 442.18539094924927,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_235b_instruct_base_t12_p09_m100",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "notes": "Large instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 131,
+    "accuracy": 0.4253246753246753,
+    "records_path": "tinker_runs/kemal_qwen3_235b_instruct_base_t12_p09_m100.task2.jsonl",
+    "runtime_sec": 435.4203987121582,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 2,
+    "teammate": "Kemal",
+    "run_name": "kemal_qwen3_235b_instruct_base_t12_p07_m100",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "notes": "Large instruct (MoE)",
+    "training_type": "Instruction",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 124,
+    "accuracy": 0.4025974025974026,
+    "records_path": "tinker_runs/kemal_qwen3_235b_instruct_base_t12_p07_m100.task2.jsonl",
+    "runtime_sec": 421.68344807624817,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_30b_instruct_base_t00_p10_m100",
+    "model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "notes": "Vision-capable medium MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 98,
+    "accuracy": 0.3181818181818182,
+    "records_path": "tinker_runs/efe_qwen3_vl_30b_instruct_base_t00_p10_m100.task4.jsonl",
+    "runtime_sec": 251.39396691322327,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_30b_instruct_base_t00_p09_m100",
+    "model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "notes": "Vision-capable medium MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 108,
+    "accuracy": 0.35064935064935066,
+    "records_path": "tinker_runs/efe_qwen3_vl_30b_instruct_base_t00_p09_m100.task4.jsonl",
+    "runtime_sec": 246.91922616958618,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_30b_instruct_base_t00_p07_m100",
+    "model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "notes": "Vision-capable medium MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 104,
+    "accuracy": 0.33766233766233766,
+    "records_path": "tinker_runs/efe_qwen3_vl_30b_instruct_base_t00_p07_m100.task4.jsonl",
+    "runtime_sec": 249.76778316497803,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_30b_instruct_base_t05_p10_m100",
+    "model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "notes": "Vision-capable medium MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 100,
+    "accuracy": 0.3246753246753247,
+    "records_path": "tinker_runs/efe_qwen3_vl_30b_instruct_base_t05_p10_m100.task4.jsonl",
+    "runtime_sec": 247.91220808029175,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_30b_instruct_base_t05_p09_m100",
+    "model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "notes": "Vision-capable medium MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 101,
+    "accuracy": 0.32792207792207795,
+    "records_path": "tinker_runs/efe_qwen3_vl_30b_instruct_base_t05_p09_m100.task4.jsonl",
+    "runtime_sec": 246.29557299613953,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_30b_instruct_base_t05_p07_m100",
+    "model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "notes": "Vision-capable medium MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 102,
+    "accuracy": 0.33116883116883117,
+    "records_path": "tinker_runs/efe_qwen3_vl_30b_instruct_base_t05_p07_m100.task4.jsonl",
+    "runtime_sec": 239.43446803092957,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_30b_instruct_base_t08_p10_m100",
+    "model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "notes": "Vision-capable medium MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 96,
+    "accuracy": 0.3116883116883117,
+    "records_path": "tinker_runs/efe_qwen3_vl_30b_instruct_base_t08_p10_m100.task4.jsonl",
+    "runtime_sec": 251.14230275154114,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_30b_instruct_base_t08_p09_m100",
+    "model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "notes": "Vision-capable medium MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 102,
+    "accuracy": 0.33116883116883117,
+    "records_path": "tinker_runs/efe_qwen3_vl_30b_instruct_base_t08_p09_m100.task4.jsonl",
+    "runtime_sec": 245.46707606315613,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_30b_instruct_base_t08_p07_m100",
+    "model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "notes": "Vision-capable medium MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 104,
+    "accuracy": 0.33766233766233766,
+    "records_path": "tinker_runs/efe_qwen3_vl_30b_instruct_base_t08_p07_m100.task4.jsonl",
+    "runtime_sec": 249.0797061920166,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_30b_instruct_base_t12_p10_m100",
+    "model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "notes": "Vision-capable medium MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 114,
+    "accuracy": 0.37012987012987014,
+    "records_path": "tinker_runs/efe_qwen3_vl_30b_instruct_base_t12_p10_m100.task4.jsonl",
+    "runtime_sec": 243.93036818504333,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_30b_instruct_base_t12_p09_m100",
+    "model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "notes": "Vision-capable medium MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 111,
+    "accuracy": 0.36038961038961037,
+    "records_path": "tinker_runs/efe_qwen3_vl_30b_instruct_base_t12_p09_m100.task4.jsonl",
+    "runtime_sec": 251.30555081367493,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_30b_instruct_base_t12_p07_m100",
+    "model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "notes": "Vision-capable medium MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 104,
+    "accuracy": 0.33766233766233766,
+    "records_path": "tinker_runs/efe_qwen3_vl_30b_instruct_base_t12_p07_m100.task4.jsonl",
+    "runtime_sec": 244.35191702842712,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_235b_instruct_base_t00_p10_m100",
+    "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "notes": "Vision large MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 186,
+    "accuracy": 0.6038961038961039,
+    "records_path": "tinker_runs/efe_qwen3_vl_235b_instruct_base_t00_p10_m100.task4.jsonl",
+    "runtime_sec": 353.75701880455017,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_235b_instruct_base_t00_p09_m100",
+    "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "notes": "Vision large MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 184,
+    "accuracy": 0.5974025974025974,
+    "records_path": "tinker_runs/efe_qwen3_vl_235b_instruct_base_t00_p09_m100.task4.jsonl",
+    "runtime_sec": 350.40861892700195,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_235b_instruct_base_t00_p07_m100",
+    "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "notes": "Vision large MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 187,
+    "accuracy": 0.6071428571428571,
+    "records_path": "tinker_runs/efe_qwen3_vl_235b_instruct_base_t00_p07_m100.task4.jsonl",
+    "runtime_sec": 357.6099841594696,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_235b_instruct_base_t05_p10_m100",
+    "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "notes": "Vision large MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 191,
+    "accuracy": 0.6201298701298701,
+    "records_path": "tinker_runs/efe_qwen3_vl_235b_instruct_base_t05_p10_m100.task4.jsonl",
+    "runtime_sec": 368.46267199516296,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_235b_instruct_base_t05_p09_m100",
+    "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "notes": "Vision large MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 188,
+    "accuracy": 0.6103896103896104,
+    "records_path": "tinker_runs/efe_qwen3_vl_235b_instruct_base_t05_p09_m100.task4.jsonl",
+    "runtime_sec": 403.5693371295929,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_235b_instruct_base_t05_p07_m100",
+    "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "notes": "Vision large MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 192,
+    "accuracy": 0.6233766233766234,
+    "records_path": "tinker_runs/efe_qwen3_vl_235b_instruct_base_t05_p07_m100.task4.jsonl",
+    "runtime_sec": 430.61767387390137,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_235b_instruct_base_t08_p10_m100",
+    "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "notes": "Vision large MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 186,
+    "accuracy": 0.6038961038961039,
+    "records_path": "tinker_runs/efe_qwen3_vl_235b_instruct_base_t08_p10_m100.task4.jsonl",
+    "runtime_sec": 447.99328875541687,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_235b_instruct_base_t08_p09_m100",
+    "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "notes": "Vision large MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 191,
+    "accuracy": 0.6201298701298701,
+    "records_path": "tinker_runs/efe_qwen3_vl_235b_instruct_base_t08_p09_m100.task4.jsonl",
+    "runtime_sec": 454.38497281074524,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_235b_instruct_base_t08_p07_m100",
+    "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "notes": "Vision large MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 191,
+    "accuracy": 0.6201298701298701,
+    "records_path": "tinker_runs/efe_qwen3_vl_235b_instruct_base_t08_p07_m100.task4.jsonl",
+    "runtime_sec": 419.41196966171265,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.8,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_235b_instruct_base_t12_p10_m100",
+    "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "notes": "Vision large MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 181,
+    "accuracy": 0.5876623376623377,
+    "records_path": "tinker_runs/efe_qwen3_vl_235b_instruct_base_t12_p10_m100.task4.jsonl",
+    "runtime_sec": 443.1241180896759,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_235b_instruct_base_t12_p09_m100",
+    "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "notes": "Vision large MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 190,
+    "accuracy": 0.6168831168831169,
+    "records_path": "tinker_runs/efe_qwen3_vl_235b_instruct_base_t12_p09_m100.task4.jsonl",
+    "runtime_sec": 422.6375939846039,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_qwen3_vl_235b_instruct_base_t12_p07_m100",
+    "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "notes": "Vision large MoE",
+    "training_type": "Vision",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 191,
+    "accuracy": 0.6201298701298701,
+    "records_path": "tinker_runs/efe_qwen3_vl_235b_instruct_base_t12_p07_m100.task4.jsonl",
+    "runtime_sec": 449.33571314811707,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 1.2,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_kimi_k2_thinking_reasoned_t00_p10_m1000",
+    "model": "moonshotai/Kimi-K2-Thinking",
+    "notes": "Kimi reasoning",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 45,
+    "accuracy": 0.1461038961038961,
+    "records_path": "tinker_runs/efe_kimi_k2_thinking_reasoned_t00_p10_m1000.task4.jsonl",
+    "runtime_sec": 3469.5407979488373,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_kimi_k2_thinking_reasoned_t00_p09_m1000",
+    "model": "moonshotai/Kimi-K2-Thinking",
+    "notes": "Kimi reasoning",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 42,
+    "accuracy": 0.13636363636363635,
+    "records_path": "tinker_runs/efe_kimi_k2_thinking_reasoned_t00_p09_m1000.task4.jsonl",
+    "runtime_sec": 2783.6811060905457,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_kimi_k2_thinking_reasoned_t00_p07_m1000",
+    "model": "moonshotai/Kimi-K2-Thinking",
+    "notes": "Kimi reasoning",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 41,
+    "accuracy": 0.1331168831168831,
+    "records_path": "tinker_runs/efe_kimi_k2_thinking_reasoned_t00_p07_m1000.task4.jsonl",
+    "runtime_sec": 1258.572881937027,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_kimi_k2_thinking_reasoned_t03_p10_m1000",
+    "model": "moonshotai/Kimi-K2-Thinking",
+    "notes": "Kimi reasoning",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 27,
+    "accuracy": 0.08766233766233766,
+    "records_path": "tinker_runs/efe_kimi_k2_thinking_reasoned_t03_p10_m1000.task4.jsonl",
+    "runtime_sec": 1424.6164910793304,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_kimi_k2_thinking_reasoned_t03_p09_m1000",
+    "model": "moonshotai/Kimi-K2-Thinking",
+    "notes": "Kimi reasoning",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 17,
+    "accuracy": 0.05519480519480519,
+    "records_path": "tinker_runs/efe_kimi_k2_thinking_reasoned_t03_p09_m1000.task4.jsonl",
+    "runtime_sec": 1048.9566569328308,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_kimi_k2_thinking_reasoned_t03_p07_m1000",
+    "model": "moonshotai/Kimi-K2-Thinking",
+    "notes": "Kimi reasoning",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 13,
+    "accuracy": 0.04220779220779221,
+    "records_path": "tinker_runs/efe_kimi_k2_thinking_reasoned_t03_p07_m1000.task4.jsonl",
+    "runtime_sec": 1222.1310820579529,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.3,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_kimi_k2_thinking_reasoned_t06_p10_m1000",
+    "model": "moonshotai/Kimi-K2-Thinking",
+    "notes": "Kimi reasoning",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 28,
+    "accuracy": 0.09090909090909091,
+    "records_path": "tinker_runs/efe_kimi_k2_thinking_reasoned_t06_p10_m1000.task4.jsonl",
+    "runtime_sec": 1672.8663549423218,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_kimi_k2_thinking_reasoned_t06_p09_m1000",
+    "model": "moonshotai/Kimi-K2-Thinking",
+    "notes": "Kimi reasoning",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 31,
+    "accuracy": 0.10064935064935066,
+    "records_path": "tinker_runs/efe_kimi_k2_thinking_reasoned_t06_p09_m1000.task4.jsonl",
+    "runtime_sec": 1250.0426268577576,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_kimi_k2_thinking_reasoned_t06_p07_m1000",
+    "model": "moonshotai/Kimi-K2-Thinking",
+    "notes": "Kimi reasoning",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 20,
+    "accuracy": 0.06493506493506493,
+    "records_path": "tinker_runs/efe_kimi_k2_thinking_reasoned_t06_p07_m1000.task4.jsonl",
+    "runtime_sec": 1315.485053062439,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_kimi_k2_thinking_reasoned_t10_p10_m1000",
+    "model": "moonshotai/Kimi-K2-Thinking",
+    "notes": "Kimi reasoning",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 38,
+    "accuracy": 0.12337662337662338,
+    "records_path": "tinker_runs/efe_kimi_k2_thinking_reasoned_t10_p10_m1000.task4.jsonl",
+    "runtime_sec": 2882.881115913391,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_kimi_k2_thinking_reasoned_t10_p09_m1000",
+    "model": "moonshotai/Kimi-K2-Thinking",
+    "notes": "Kimi reasoning",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 41,
+    "accuracy": 0.1331168831168831,
+    "records_path": "tinker_runs/efe_kimi_k2_thinking_reasoned_t10_p09_m1000.task4.jsonl",
+    "runtime_sec": 2800.9070739746094,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  },
+  {
+    "task_index": 4,
+    "teammate": "Efe",
+    "run_name": "efe_kimi_k2_thinking_reasoned_t10_p07_m1000",
+    "model": "moonshotai/Kimi-K2-Thinking",
+    "notes": "Kimi reasoning",
+    "training_type": "Reasoning",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 37,
+    "accuracy": 0.12012987012987013,
+    "records_path": "tinker_runs/efe_kimi_k2_thinking_reasoned_t10_p07_m1000.task4.jsonl",
+    "runtime_sec": 1614.9383130073547,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 1.0,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\n\n\n"
+      ]
+    }
+  }
+]

@@ -1,0 +1,88 @@
+[
+  {
+    "task_index": 2,
+    "teammate": "Tinker-LoRA",
+    "run_name": "tinker_lora_qwen3-8b-base_r16_base_fs1pc_t05_p07_m100",
+    "model": "Qwen/Qwen3-8B-Base",
+    "notes": "Eval-only from checkpoint: tinker://a30ac508-b825-57ca-9fc1-311f37d9a99b:train:0/sampler_weights/tinker_lora_qwen3-8b-base_r16_base_t05_p07_m100-qwen3_repro_vales-final",
+    "training_type": "LoRA",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 218,
+    "accuracy": 0.7077922077922078,
+    "records_path": "tinker_runs_finetuned\\tinker_lora_qwen3-8b-base_r16_base_fs1pc_t05_p07_m100.task2.jsonl",
+    "runtime_sec": 425.67915534973145,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\\n\\n"
+      ]
+    },
+    "training_params": {
+      "mode": "eval_from_checkpoint",
+      "eval_only": true,
+      "conversion_only": false,
+      "did_update_weights": false,
+      "resume_from": null,
+      "eval_from": "tinker://a30ac508-b825-57ca-9fc1-311f37d9a99b:train:0/sampler_weights/tinker_lora_qwen3-8b-base_r16_base_t05_p07_m100-qwen3_repro_vales-final",
+      "inherited_hint_balanced": null,
+      "few_shot": {
+        "enabled": true,
+        "split": "train",
+        "per_class": 1,
+        "strategy": "shortest",
+        "seed": 42,
+        "examples": [
+          {
+            "dataset_index": 1130,
+            "gold_label": "Clear Reply",
+            "question": "Clarification",
+            "answer": "Sure.",
+            "prompt_tokens": 62
+          },
+          {
+            "dataset_index": 429,
+            "gold_label": "Clear Non-Reply",
+            "question": "Payment",
+            "answer": "The what?",
+            "prompt_tokens": 62
+          },
+          {
+            "dataset_index": 1472,
+            "gold_label": "Ambivalent",
+            "question": "Message on Syria:",
+            "answer": "Yes.",
+            "prompt_tokens": 63
+          }
+        ]
+      },
+      "checkpoint_tag": "20251225_181441_52056",
+      "checkpoint_prefix": "tinker_lora_qwen3-8b-base_r16_base_fs1pc_t05_p07_m100-20251225_181441_52056",
+      "final_sampler_checkpoint_path": "tinker://a30ac508-b825-57ca-9fc1-311f37d9a99b:train:0/sampler_weights/tinker_lora_qwen3-8b-base_r16_base_t05_p07_m100-qwen3_repro_vales-final",
+      "final_training_checkpoint_path": null,
+      "training_run_id": null,
+      "rank": 16,
+      "seed": null,
+      "train_mlp": null,
+      "train_attn": null,
+      "train_unembed": null,
+      "learning_rate": null,
+      "weight_decay": null,
+      "grad_clip_norm": null,
+      "epochs": null,
+      "epochs_completed": null,
+      "batch_size": null,
+      "balanced": null,
+      "train_time_sec": null,
+      "class_counts": {},
+      "removed_test_overlap_count": 0,
+      "saved_state_path": null,
+      "saved_epoch_paths": []
+    }
+  }
+]

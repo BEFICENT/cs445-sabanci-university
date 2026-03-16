@@ -1,0 +1,5 @@
+tinker
+transformers
+datasets
+huggingface_hub
+tiktoken

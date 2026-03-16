@@ -1,0 +1,62 @@
+[
+  {
+    "task_index": 1,
+    "teammate": "Tinker-LoRA",
+    "run_name": "tinker_lora_gpt-oss-20b_r8_reasoned_eval_t06_p09_m1000",
+    "model": "openai/gpt-oss-20b",
+    "notes": "LoRA via Tinker training_client (rank=8)",
+    "training_type": "LoRA",
+    "prompt_style": "reasoned",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 212,
+    "accuracy": 0.6883116883116883,
+    "records_path": "tinker_runs_finetuned\\tinker_lora_gpt-oss-20b_r8_reasoned_eval_t06_p09_m1000.task1.jsonl",
+    "runtime_sec": 509.9004340171814,
+    "sampling_params": {
+      "max_tokens": 1000,
+      "temperature": 0.6,
+      "top_p": 0.9,
+      "stop": [
+        "]]",
+        "\\n\\n\\n"
+      ]
+    },
+    "training_params": {
+      "mode": "convert_only",
+      "eval_only": true,
+      "conversion_only": true,
+      "did_update_weights": false,
+      "resume_from": "tinker://e2447028-0e02-5b9a-8e9e-2ab222193180:train:0/weights/tinker_lora_gpt-oss-20b_r8_reasoned_t06_p09_m1000-gptoss20b_r8_e2_bal_reasoned_t06_p09-final",
+      "eval_from": null,
+      "inherited_hint_balanced": true,
+      "checkpoint_tag": "gptoss20b_reasoned_convert",
+      "checkpoint_prefix": "tinker_lora_gpt-oss-20b_r8_reasoned_eval_t06_p09_m1000-gptoss20b_reasoned_convert",
+      "final_sampler_checkpoint_path": "tinker://d86f87d5-3c0c-5d8a-885f-9bb5ea47f9a9:train:0/sampler_weights/tinker_lora_gpt-oss-20b_r16_reasoned_t06_p09_m1000-gptoss20b_reasoned_convert-final",
+      "final_training_checkpoint_path": null,
+      "training_run_id": "d86f87d5-3c0c-5d8a-885f-9bb5ea47f9a9:train:0",
+      "rank": 8,
+      "seed": null,
+      "train_mlp": null,
+      "train_attn": null,
+      "train_unembed": null,
+      "learning_rate": null,
+      "weight_decay": null,
+      "grad_clip_norm": null,
+      "epochs": 0.0,
+      "epochs_completed": 0.0,
+      "batch_size": null,
+      "balanced": null,
+      "train_time_sec": null,
+      "class_counts": {
+        "Clear Reply": 1052,
+        "Clear Non-Reply": 356,
+        "Ambivalent": 2040
+      },
+      "removed_test_overlap_count": 0,
+      "saved_state_path": null,
+      "saved_epoch_paths": []
+    }
+  }
+]

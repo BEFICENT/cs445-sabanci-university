@@ -1,0 +1,55 @@
+[
+  {
+    "task_index": 2,
+    "teammate": "Tinker-LoRA",
+    "run_name": "tinker_lora_qwen3-8b-base_r16_base_t05_p07_m100",
+    "model": "Qwen/Qwen3-8B-Base",
+    "notes": "LoRA via Tinker training_client (rank=16)",
+    "training_type": "LoRA",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 216,
+    "accuracy": 0.7012987012987013,
+    "records_path": "tinker_runs_finetuned\\tinker_lora_qwen3-8b-base_r16_base_t05_p07_m100.task2.jsonl",
+    "runtime_sec": 374.1488530635834,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\\n\\n"
+      ]
+    },
+    "training_params": {
+      "eval_only": false,
+      "checkpoint_tag": "qwen3_repro_vales",
+      "checkpoint_prefix": "tinker_lora_qwen3-8b-base_r16_base_t05_p07_m100-qwen3_repro_vales",
+      "final_sampler_checkpoint_path": "tinker://a30ac508-b825-57ca-9fc1-311f37d9a99b:train:0/sampler_weights/tinker_lora_qwen3-8b-base_r16_base_t05_p07_m100-qwen3_repro_vales-final",
+      "final_training_checkpoint_path": null,
+      "training_run_id": "a30ac508-b825-57ca-9fc1-311f37d9a99b:train:0",
+      "rank": 16,
+      "seed": 42,
+      "train_mlp": true,
+      "train_attn": true,
+      "train_unembed": true,
+      "learning_rate": 0.0001,
+      "weight_decay": 0.0,
+      "grad_clip_norm": 1.0,
+      "epochs": 2.0,
+      "batch_size": 8,
+      "balanced": true,
+      "train_time_sec": 5037.708278894424,
+      "class_counts": {
+        "Clear Reply": 1052,
+        "Clear Non-Reply": 356,
+        "Ambivalent": 2040
+      },
+      "removed_test_overlap_count": 0,
+      "saved_state_path": null,
+      "saved_epoch_paths": []
+    }
+  }
+]

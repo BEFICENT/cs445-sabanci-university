@@ -1,0 +1,88 @@
+[
+  {
+    "task_index": 1,
+    "teammate": "Tinker-LoRA",
+    "run_name": "tinker_lora_gpt-oss-20b_r8_base_eval_base_fs1pc_t05_p07_m100",
+    "model": "openai/gpt-oss-20b",
+    "notes": "Eval-only from checkpoint: tinker://f63e46e3-6610-5486-a14e-67350e7515b2:train:0/sampler_weights/tinker_lora_gpt-oss-20b_r16_base_t05_p07_m100-gptoss20b_base_convert-final",
+    "training_type": "LoRA",
+    "prompt_style": "base",
+    "split": "test",
+    "limit": null,
+    "processed": 308,
+    "correct": 226,
+    "accuracy": 0.7337662337662337,
+    "records_path": "tinker_runs_finetuned\\tinker_lora_gpt-oss-20b_r8_base_eval_base_fs1pc_t05_p07_m100.task1.jsonl",
+    "runtime_sec": 579.6960308551788,
+    "sampling_params": {
+      "max_tokens": 100,
+      "temperature": 0.5,
+      "top_p": 0.7,
+      "stop": [
+        "]]",
+        "\\n\\n"
+      ]
+    },
+    "training_params": {
+      "mode": "eval_from_checkpoint",
+      "eval_only": true,
+      "conversion_only": false,
+      "did_update_weights": false,
+      "resume_from": null,
+      "eval_from": "tinker://f63e46e3-6610-5486-a14e-67350e7515b2:train:0/sampler_weights/tinker_lora_gpt-oss-20b_r16_base_t05_p07_m100-gptoss20b_base_convert-final",
+      "inherited_hint_balanced": null,
+      "few_shot": {
+        "enabled": true,
+        "split": "train",
+        "per_class": 1,
+        "strategy": "shortest",
+        "seed": 42,
+        "examples": [
+          {
+            "dataset_index": 1130,
+            "gold_label": "Clear Reply",
+            "question": "Clarification",
+            "answer": "Sure.",
+            "prompt_tokens": 62
+          },
+          {
+            "dataset_index": 429,
+            "gold_label": "Clear Non-Reply",
+            "question": "Payment",
+            "answer": "The what?",
+            "prompt_tokens": 62
+          },
+          {
+            "dataset_index": 1472,
+            "gold_label": "Ambivalent",
+            "question": "Message on Syria:",
+            "answer": "Yes.",
+            "prompt_tokens": 63
+          }
+        ]
+      },
+      "checkpoint_tag": "20251225_181434_31008",
+      "checkpoint_prefix": "tinker_lora_gpt-oss-20b_r8_base_eval_base_fs1pc_t05_p07_m100-20251225_181434_31008",
+      "final_sampler_checkpoint_path": "tinker://f63e46e3-6610-5486-a14e-67350e7515b2:train:0/sampler_weights/tinker_lora_gpt-oss-20b_r16_base_t05_p07_m100-gptoss20b_base_convert-final",
+      "final_training_checkpoint_path": null,
+      "training_run_id": null,
+      "rank": 8,
+      "seed": null,
+      "train_mlp": null,
+      "train_attn": null,
+      "train_unembed": null,
+      "learning_rate": null,
+      "weight_decay": null,
+      "grad_clip_norm": null,
+      "epochs": null,
+      "epochs_completed": null,
+      "batch_size": null,
+      "balanced": null,
+      "train_time_sec": null,
+      "class_counts": {},
+      "removed_test_overlap_count": 0,
+      "saved_state_path": null,
+      "saved_epoch_paths": []
+    }
+  }
+]
